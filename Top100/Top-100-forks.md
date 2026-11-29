@@ -5,104 +5,104 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [datasharing](https://github.com/jtleek/datasharing) | 6803 | 241337 | None | 308 | The Leek group guide to data sharing  | 2024-08-07T08:29:32Z |
-| 2 | [Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14250 | 161747 | HTML | 2857 | This repo is for demonstration purposes only. | 2024-08-21T15:25:42Z |
-| 3 | [ProgrammingAssignment2](https://github.com/rdpeng/ProgrammingAssignment2) | 898 | 143073 | R | 204 | Repository for Programming Assignment 2 for R Programming on Coursera | 2024-08-14T21:14:33Z |
-| 4 | [rea](https://github.com/morluto/rea) | 482045 | 116994 | TypeScript | 600 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-28T19:46:45Z |
-| 5 | [first-contributions](https://github.com/firstcontributions/first-contributions) | 57025 | 113368 | None | 45 | 🚀✨ Help beginners to contribute to open source projects | 2026-11-28T19:00:43Z |
-| 6 | [claw-code](https://github.com/ultraworkers/claw-code) | 194686 | 107028 | Rust | 1 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-27T20:46:35Z |
-| 7 | [css-exercises](https://github.com/TheOdinProject/css-exercises) | 2748 | 94728 | HTML | 0 | None | 2026-10-18T23:47:55Z |
-| 8 | [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29844 | 86976 | Jupyter Notebook | 156 | Course Files for Complete Python 3 Bootcamp Course on Udemy | 2025-06-24T04:54:16Z |
-| 9 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85793 | Groovy | 72 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
-| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365168 | 85287 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
-| 11 | [openclaw](https://github.com/openclaw/openclaw) | 395370 | 83006 | TypeScript | 5553 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-28T19:58:20Z |
-| 12 | [gitignore](https://github.com/github/gitignore) | 176474 | 81976 | None | 0 | A collection of useful .gitignore templates | 2026-11-24T22:37:32Z |
-| 13 | [bootstrap](https://github.com/twbs/bootstrap) | 175111 | 78910 | JavaScript | 131 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. | 2026-11-26T06:55:29Z |
-| 14 | [websites](https://github.com/RikkaApps/websites) | 484 | 77756 | Vue | 2210 | Websites for Rikka apps. | 2024-08-21T11:46:47Z |
-| 15 | [tensorflow](https://github.com/tensorflow/tensorflow) | 201731 | 77311 | C++ | 405 | An Open Source Machine Learning Framework for Everyone | 2026-11-28T16:08:49Z |
-| 16 | [cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor) | 2867 | 73400 | JavaScript | 75 | nightscout web monitor | 2026-11-25T17:04:36Z |
-| 17 | [docs](https://github.com/github/docs) | 21567 | 69772 | TypeScript | 43 | The open-source repo for docs.github.com | 2026-11-27T17:28:23Z |
-| 18 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402403 | 67281 | Python | 37 | :books: Freely available programming books | 2026-11-27T01:01:33Z |
-| 19 | [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 124480 | 67184 | Jupyter Notebook | 0 | 21 Lessons, Get Started Building with Generative AI  | 2026-11-26T03:43:40Z |
-| 20 | [linux](https://github.com/torvalds/linux) | 256961 | 66777 | C | 0 | Linux kernel source tree | 2026-11-28T17:24:41Z |
-| 21 | [n8n](https://github.com/n8n-io/n8n) | 212368 | 61679 | TypeScript | 307 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 2026-11-28T19:56:29Z |
-| 22 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | 266734 | 60578 | Python | 20218 | The agent that grows with you | 2026-11-28T19:52:53Z |
-| 23 | [dio-lab-open-source](https://github.com/digitalinnovationone/dio-lab-open-source) | 8719 | 59731 | Jupyter Notebook | 6834 | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Digital Innovation One. | 2026-07-20T14:15:33Z |
-| 24 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379597 | 59413 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
-| 25 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75156 | 58948 | Python | 24 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | 2026-11-28T14:55:19Z |
-| 26 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 88984 | 58402 | TypeScript | 702 | ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows. | 2026-10-20T10:19:31Z |
-| 27 | [opencv](https://github.com/opencv/opencv) | 91756 | 57137 | C++ | 2595 | Open Source Computer Vision Library | 2026-11-28T14:46:34Z |
-| 28 | [public-apis](https://github.com/public-apis/public-apis) | 501895 | 56502 | Python | 76 | A collective list of free APIs | 2026-11-27T19:07:13Z |
-| 29 | [ExData_Plotting1](https://github.com/rdpeng/ExData_Plotting1) | 312 | 56093 | None | 77 | Plotting Assignment 1 for Exploratory Data Analysis | 2024-07-04T20:52:28Z |
-| 30 | [Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188040 | 55654 | Jupyter Notebook | 551 | Python - 100天从新手到大师 | 2026-07-29T15:18:29Z |
-| 31 | [ant-design](https://github.com/ant-design/ant-design) | 100412 | 54611 | TypeScript | 957 | An enterprise-class UI design language and React UI library | 2026-11-28T17:12:01Z |
-| 32 | [tutorials](https://github.com/eugenp/tutorials) | 37305 | 53008 | Java | 10 | Getting Started with Spring Boot 3:  | 2026-11-28T19:19:47Z |
-| 33 | [edgetunnel](https://github.com/zizifn/edgetunnel) | 9354 | 52971 | JavaScript | 99 | Running V2ray inside edge/serverless runtime | 2024-11-27T09:26:03Z |
-| 34 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566172 | 52876 | Markdown | 276 | Master programming by recreating your favorite technologies from scratch. | 2026-11-19T05:32:02Z |
-| 35 | [react](https://github.com/react/react) | 252834 | 51886 | JavaScript | 878 | The library for web and native user interfaces. | 2026-11-26T17:11:03Z |
-| 36 | [Python](https://github.com/TheAlgorithms/Python) | 226523 | 51361 | Python | 13 | All Algorithms implemented in Python | 2026-11-13T04:28:36Z |
-| 37 | [CS-Notes](https://github.com/CyC2018/CS-Notes) | 186602 | 50582 | JavaScript | 119 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | 2026-11-27T19:44:25Z |
-| 38 | [javascript-exercises](https://github.com/TheOdinProject/javascript-exercises) | 1678 | 49238 | JavaScript | 0 | None | 2026-10-20T13:50:56Z |
-| 39 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459697 | 47347 | TypeScript | 81 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-27T12:00:14Z |
-| 40 | [it-cert-automation-practice](https://github.com/google/it-cert-automation-practice) | 1047 | 46845 | Python | 123 | Google IT Automation with Python Professional Certificate - Practice files | 2024-08-21T14:58:21Z |
-| 41 | [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31732 | 46147 | Lua | 10 | A launch point for your personal nvim configuration | 2026-10-05T21:48:03Z |
-| 42 | [JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159694 | 46084 | JavaScript | 20 | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | 2026-11-27T13:17:09Z |
-| 43 | [ECC](https://github.com/affaan-m/ECC) | 312383 | 45883 | JavaScript | 110 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | 2026-11-23T04:55:48Z |
-| 44 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188204 | 45819 | Python | 322 | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. | 2026-11-28T19:55:07Z |
-| 45 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372952 | 45513 | TypeScript | 1 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-27T18:47:20Z |
-| 46 | [kubernetes](https://github.com/kubernetes/kubernetes) | 129262 | 45022 | Go | 1875 | Production-Grade Container Scheduling and Management | 2026-11-27T07:00:48Z |
-| 47 | [vscode](https://github.com/microsoft/vscode) | 195713 | 44795 | TypeScript | 18644 | Visual Studio Code | 2026-11-28T20:00:10Z |
-| 48 | [models](https://github.com/tensorflow/models) | 77633 | 44695 | Python | 1067 | Models and examples built with TensorFlow | 2026-11-16T22:46:00Z |
-| 49 | [qmk_firmware](https://github.com/qmk/qmk_firmware) | 20840 | 44413 | C | 321 | Open-source keyboard firmware for Atmel AVR and Arm USB families | 2026-11-27T04:13:22Z |
-| 50 | [spring-boot](https://github.com/spring-projects/spring-boot) | 81874 | 42599 | Java | 450 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | 2026-11-28T16:10:00Z |
-| 51 | [JavaScript30](https://github.com/wesbos/JavaScript30) | 29315 | 42373 | HTML | 0 | 30 Day Vanilla JS Challenge | 2026-06-01T07:32:38Z |
-| 52 | [DO180-apps](https://github.com/RedHatTraining/DO180-apps) | 304 | 42204 | JavaScript | 1 | DO180 Repository for Sample Applications | 2026-08-04T16:12:17Z |
-| 53 | [patchwork](https://github.com/jlord/patchwork) | 1172 | 41761 | Rich Text Format | 29 | All the Git-it Workshop completers!  | 2025-12-27T18:07:17Z |
-| 54 | [bitcoin](https://github.com/bitcoin/bitcoin) | 90778 | 39448 | C++ | 352 | Bitcoin Core integration/staging tree | 2026-11-27T20:04:37Z |
-| 55 | [core](https://github.com/home-assistant/core) | 92497 | 39370 | Python | 2691 | :house_with_garden: Open source home automation that puts local control and privacy first. | 2026-11-28T19:32:41Z |
-| 56 | [spring-framework](https://github.com/spring-projects/spring-framework) | 60336 | 38915 | Java | 314 | Spring Framework | 2026-11-28T15:59:26Z |
-| 57 | [awesome](https://github.com/sindresorhus/awesome) | 544350 | 38732 | None | 15 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | 2026-09-02T02:10:47Z |
-| 58 | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | 79840 | 38276 | JavaScript | 169 | :zap: Dynamically generated stats for your github readmes | 2026-10-01T01:02:55Z |
-| 59 | [swot](https://github.com/leereilly/swot) | 1182 | 38046 | Ruby | 0 | Archived — SWOT delighted millions of students with GitHub discounts and saved bazillions of review hours. Follow JetBrains/swot  for future updates. | 2025-09-13T20:17:03Z |
-| 60 | [node](https://github.com/nodejs/node) | 123924 | 37938 | JavaScript | 629 | Node.js JavaScript runtime ✨🐢🚀✨ | 2026-11-28T18:50:47Z |
-| 61 | [three.js](https://github.com/mrdoob/three.js) | 119646 | 37064 | JavaScript | 253 | JavaScript 3D Library. | 2026-11-28T14:27:30Z |
-| 62 | [project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290638 | 36884 | Python | 154 | Curated list of project-based tutorials | 2026-11-23T06:41:02Z |
+| 1 | [datasharing](https://github.com/jtleek/datasharing) | 6803 | 241332 | None | 308 | The Leek group guide to data sharing  | 2024-08-07T08:29:32Z |
+| 2 | [Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14253 | 161773 | HTML | 2857 | This repo is for demonstration purposes only. | 2024-08-21T15:25:42Z |
+| 3 | [ProgrammingAssignment2](https://github.com/rdpeng/ProgrammingAssignment2) | 898 | 143071 | R | 204 | Repository for Programming Assignment 2 for R Programming on Coursera | 2024-08-14T21:14:33Z |
+| 4 | [rea](https://github.com/morluto/rea) | 483189 | 117232 | TypeScript | 603 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-29T19:51:13Z |
+| 5 | [first-contributions](https://github.com/firstcontributions/first-contributions) | 57041 | 113417 | None | 45 | 🚀✨ Help beginners to contribute to open source projects | 2026-11-29T19:41:51Z |
+| 6 | [claw-code](https://github.com/ultraworkers/claw-code) | 194701 | 107013 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-29T03:13:11Z |
+| 7 | [css-exercises](https://github.com/TheOdinProject/css-exercises) | 2748 | 94737 | HTML | 0 | None | 2026-10-18T23:47:55Z |
+| 8 | [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29844 | 86970 | Jupyter Notebook | 156 | Course Files for Complete Python 3 Bootcamp Course on Udemy | 2025-06-24T04:54:16Z |
+| 9 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85787 | Groovy | 72 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
+| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365199 | 85290 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
+| 11 | [openclaw](https://github.com/openclaw/openclaw) | 395436 | 83032 | TypeScript | 5488 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-29T19:59:44Z |
+| 12 | [gitignore](https://github.com/github/gitignore) | 176490 | 81974 | None | 0 | A collection of useful .gitignore templates | 2026-11-24T22:37:32Z |
+| 13 | [bootstrap](https://github.com/twbs/bootstrap) | 175120 | 78944 | JavaScript | 132 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. | 2026-11-29T01:12:27Z |
+| 14 | [websites](https://github.com/RikkaApps/websites) | 484 | 77971 | Vue | 2212 | Websites for Rikka apps. | 2024-08-21T11:46:47Z |
+| 15 | [tensorflow](https://github.com/tensorflow/tensorflow) | 201835 | 77299 | C++ | 405 | An Open Source Machine Learning Framework for Everyone | 2026-11-29T19:03:12Z |
+| 16 | [cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor) | 2867 | 73404 | JavaScript | 75 | nightscout web monitor | 2026-11-25T17:04:36Z |
+| 17 | [docs](https://github.com/github/docs) | 21580 | 69803 | TypeScript | 44 | The open-source repo for docs.github.com | 2026-11-27T17:28:23Z |
+| 18 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402467 | 67296 | Python | 38 | :books: Freely available programming books | 2026-11-27T01:01:33Z |
+| 19 | [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 124546 | 67236 | Jupyter Notebook | 0 | 21 Lessons, Get Started Building with Generative AI  | 2026-11-26T03:43:40Z |
+| 20 | [linux](https://github.com/torvalds/linux) | 257172 | 66789 | C | 0 | Linux kernel source tree | 2026-11-29T17:54:30Z |
+| 21 | [n8n](https://github.com/n8n-io/n8n) | 212475 | 61701 | TypeScript | 310 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 2026-11-29T19:59:54Z |
+| 22 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | 266988 | 60670 | Python | 20016 | The agent that grows with you | 2026-11-29T19:58:31Z |
+| 23 | [dio-lab-open-source](https://github.com/digitalinnovationone/dio-lab-open-source) | 8718 | 59725 | Jupyter Notebook | 6834 | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Digital Innovation One. | 2026-07-20T14:15:33Z |
+| 24 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379727 | 59431 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
+| 25 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75337 | 59050 | Python | 23 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | 2026-11-29T15:09:22Z |
+| 26 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 88987 | 58397 | TypeScript | 702 | ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows. | 2026-10-20T10:19:31Z |
+| 27 | [opencv](https://github.com/opencv/opencv) | 91767 | 57143 | C++ | 2598 | Open Source Computer Vision Library | 2026-11-29T17:51:47Z |
+| 28 | [public-apis](https://github.com/public-apis/public-apis) | 502080 | 56575 | Python | 79 | A collective list of free APIs | 2026-11-29T16:12:05Z |
+| 29 | [ExData_Plotting1](https://github.com/rdpeng/ExData_Plotting1) | 312 | 56092 | None | 77 | Plotting Assignment 1 for Exploratory Data Analysis | 2024-07-04T20:52:28Z |
+| 30 | [Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188056 | 55654 | Jupyter Notebook | 551 | Python - 100天从新手到大师 | 2026-07-29T15:18:29Z |
+| 31 | [ant-design](https://github.com/ant-design/ant-design) | 100422 | 54611 | TypeScript | 957 | An enterprise-class UI design language and React UI library | 2026-11-29T15:54:13Z |
+| 32 | [tutorials](https://github.com/eugenp/tutorials) | 37305 | 53002 | Java | 10 | Getting Started with Spring Boot 3:  | 2026-11-29T13:29:58Z |
+| 33 | [edgetunnel](https://github.com/zizifn/edgetunnel) | 9353 | 53000 | JavaScript | 99 | Running V2ray inside edge/serverless runtime | 2024-11-27T09:26:03Z |
+| 34 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566387 | 52897 | Markdown | 276 | Master programming by recreating your favorite technologies from scratch. | 2026-11-19T05:32:02Z |
+| 35 | [react](https://github.com/react/react) | 252938 | 51898 | JavaScript | 891 | The library for web and native user interfaces. | 2026-11-26T17:11:03Z |
+| 36 | [Python](https://github.com/TheAlgorithms/Python) | 226543 | 51366 | Python | 13 | All Algorithms implemented in Python | 2026-11-13T04:28:36Z |
+| 37 | [CS-Notes](https://github.com/CyC2018/CS-Notes) | 186613 | 50580 | JavaScript | 119 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | 2026-11-27T19:44:25Z |
+| 38 | [javascript-exercises](https://github.com/TheOdinProject/javascript-exercises) | 1677 | 49244 | JavaScript | 0 | None | 2026-10-20T13:50:56Z |
+| 39 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459735 | 47351 | TypeScript | 84 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-27T12:00:14Z |
+| 40 | [it-cert-automation-practice](https://github.com/google/it-cert-automation-practice) | 1047 | 46846 | Python | 123 | Google IT Automation with Python Professional Certificate - Practice files | 2024-08-21T14:58:21Z |
+| 41 | [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31735 | 46137 | Lua | 10 | A launch point for your personal nvim configuration | 2026-10-05T21:48:03Z |
+| 42 | [JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159708 | 46086 | JavaScript | 20 | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | 2026-11-27T13:17:09Z |
+| 43 | [ECC](https://github.com/affaan-m/ECC) | 312901 | 45956 | JavaScript | 111 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | 2026-11-23T04:55:48Z |
+| 44 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188227 | 45821 | Python | 324 | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. | 2026-11-29T19:56:29Z |
+| 45 | [vscode](https://github.com/microsoft/vscode) | 195845 | 45705 | TypeScript | 18633 | Visual Studio Code | 2026-11-29T19:59:35Z |
+| 46 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373030 | 45520 | TypeScript | 1 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-27T18:47:20Z |
+| 47 | [kubernetes](https://github.com/kubernetes/kubernetes) | 129360 | 45018 | Go | 1876 | Production-Grade Container Scheduling and Management | 2026-11-27T07:00:48Z |
+| 48 | [models](https://github.com/tensorflow/models) | 77631 | 44693 | Python | 1067 | Models and examples built with TensorFlow | 2026-11-16T22:46:00Z |
+| 49 | [qmk_firmware](https://github.com/qmk/qmk_firmware) | 20843 | 44411 | C | 321 | Open-source keyboard firmware for Atmel AVR and Arm USB families | 2026-11-27T04:13:22Z |
+| 50 | [spring-boot](https://github.com/spring-projects/spring-boot) | 81897 | 42593 | Java | 450 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | 2026-11-28T16:10:00Z |
+| 51 | [JavaScript30](https://github.com/wesbos/JavaScript30) | 29314 | 42374 | HTML | 0 | 30 Day Vanilla JS Challenge | 2026-06-01T07:32:38Z |
+| 52 | [DO180-apps](https://github.com/RedHatTraining/DO180-apps) | 304 | 42203 | JavaScript | 1 | DO180 Repository for Sample Applications | 2026-08-04T16:12:17Z |
+| 53 | [patchwork](https://github.com/jlord/patchwork) | 1171 | 41769 | Rich Text Format | 29 | All the Git-it Workshop completers!  | 2025-12-27T18:07:17Z |
+| 54 | [bitcoin](https://github.com/bitcoin/bitcoin) | 90781 | 39449 | C++ | 352 | Bitcoin Core integration/staging tree | 2026-11-27T20:04:37Z |
+| 55 | [core](https://github.com/home-assistant/core) | 92530 | 39387 | Python | 2710 | :house_with_garden: Open source home automation that puts local control and privacy first. | 2026-11-29T19:22:14Z |
+| 56 | [spring-framework](https://github.com/spring-projects/spring-framework) | 60340 | 38917 | Java | 314 | Spring Framework | 2026-11-28T15:59:26Z |
+| 57 | [awesome](https://github.com/sindresorhus/awesome) | 544896 | 38762 | None | 15 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | 2026-09-02T02:10:47Z |
+| 58 | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | 79846 | 38278 | JavaScript | 169 | :zap: Dynamically generated stats for your github readmes | 2026-10-01T01:02:55Z |
+| 59 | [swot](https://github.com/leereilly/swot) | 1182 | 38041 | Ruby | 0 | Archived — SWOT delighted millions of students with GitHub discounts and saved bazillions of review hours. Follow JetBrains/swot  for future updates. | 2025-09-13T20:17:03Z |
+| 60 | [node](https://github.com/nodejs/node) | 124033 | 37932 | JavaScript | 628 | Node.js JavaScript runtime ✨🐢🚀✨ | 2026-11-29T17:36:32Z |
+| 61 | [three.js](https://github.com/mrdoob/three.js) | 119752 | 37085 | JavaScript | 255 | JavaScript 3D Library. | 2026-11-29T18:50:04Z |
+| 62 | [project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290688 | 36889 | Python | 155 | Curated list of project-based tutorials | 2026-11-23T06:41:02Z |
 | 63 | [RepData_PeerAssessment1](https://github.com/rdpeng/RepData_PeerAssessment1) | 110 | 36696 | None | 7 | Peer Assessment 1 for Reproducible Research | 2024-08-17T20:06:41Z |
-| 64 | [register](https://github.com/is-a-dev/register) | 11924 | 36579 | JavaScript | 0 | Grab your own sweet-looking '.is-a.dev' subdomain. | 2026-11-27T18:17:00Z |
-| 65 | [cpython](https://github.com/python/cpython) | 78330 | 36482 | Python | 6962 | The Python programming language | 2026-11-28T17:44:11Z |
-| 66 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288373 | 36029 | TypeScript | 0 | DeepSeek Harness: Everything is a Plugin. | 2026-11-28T12:36:09Z |
-| 67 | [transformers](https://github.com/huggingface/transformers) | 169315 | 35323 | Python | 397 | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  | 2026-11-28T19:25:04Z |
-| 68 | [django](https://github.com/django/django) | 91726 | 35015 | Python | 0 | The Web framework for perfectionists with deadlines. | 2026-11-27T10:25:49Z |
-| 69 | [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 144893 | 34611 | None | 91 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models | 2026-10-12T15:19:01Z |
-| 70 | [jekyll-now](https://github.com/barryclark/jekyll-now) | 8402 | 34600 | CSS | 156 | Build a Jekyll blog in minutes, without touching the command line. | 2024-08-19T16:05:35Z |
-| 71 | [odoo](https://github.com/odoo/odoo) | 56176 | 34435 | Python | 3925 | Odoo. Open Source Apps To Grow Your Business. | 2026-11-28T19:38:09Z |
-| 72 | [simple-java-maven-app](https://github.com/jenkins-docs/simple-java-maven-app) | 544 | 33839 | Shell | 0 | For an introductory tutorial on how to use Jenkins to build a simple Java application with Maven. | 2026-11-03T21:53:28Z |
-| 73 | [vue](https://github.com/vuejs/vue) | 212491 | 33652 | TypeScript | 368 | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core | 2024-10-10T07:24:15Z |
-| 74 | [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184843 | 33298 | None | 0 | A book series (2 published editions) on the JS language. | 2026-10-31T16:14:40Z |
-| 75 | [next.js](https://github.com/vercel/next.js) | 143753 | 32653 | JavaScript | 1148 | The React Framework | 2026-11-28T18:13:11Z |
-| 76 | [material-ui](https://github.com/mui/material-ui) | 99411 | 32447 | JavaScript | 1394 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. | 2026-11-28T15:13:30Z |
-| 77 | [flutter](https://github.com/flutter/flutter) | 181370 | 31973 | Dart | 12856 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-11-28T00:53:00Z |
-| 78 | [LibreTV](https://github.com/LibreSpark/LibreTV) | 26046 | 31812 | TypeScript | 13 | 一分钟搭建影视站，支持Docker等部署方式 | 2026-11-18T12:24:34Z |
-| 79 | [BPB-Worker-Panel](https://github.com/bia-pain-bache/BPB-Worker-Panel) | 13918 | 31527 | TypeScript | 27 | A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores. | 2026-07-20T13:07:08Z |
-| 80 | [opencode](https://github.com/anomalyco/opencode) | 229772 | 31296 | TypeScript | 2810 | The open source coding agent. | 2026-11-28T19:43:32Z |
-| 81 | [spring-petclinic](https://github.com/spring-projects/spring-petclinic) | 9684 | 31285 | CSS | 3 | A sample Spring-based application | 2026-11-28T17:35:40Z |
-| 82 | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165399 | 30986 | Python | 2427 | Stable Diffusion web UI | 2026-03-02T07:00:53Z |
-| 83 | [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196767 | 30948 | JavaScript | 146 | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | 2026-07-26T02:43:08Z |
+| 64 | [register](https://github.com/is-a-dev/register) | 11936 | 36665 | JavaScript | 0 | Grab your own sweet-looking '.is-a.dev' subdomain. | 2026-11-29T12:59:54Z |
+| 65 | [cpython](https://github.com/python/cpython) | 78425 | 36472 | Python | 6956 | The Python programming language | 2026-11-29T17:19:11Z |
+| 66 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288740 | 36101 | TypeScript | 0 | DeepSeek Harness: Everything is a Plugin. | 2026-11-28T12:36:09Z |
+| 67 | [transformers](https://github.com/huggingface/transformers) | 169379 | 35340 | Python | 400 | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  | 2026-11-29T19:11:03Z |
+| 68 | [django](https://github.com/django/django) | 91813 | 35003 | Python | 0 | The Web framework for perfectionists with deadlines. | 2026-11-27T10:25:49Z |
+| 69 | [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 144930 | 34609 | None | 91 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models | 2026-10-12T15:19:01Z |
+| 70 | [jekyll-now](https://github.com/barryclark/jekyll-now) | 8402 | 34597 | CSS | 156 | Build a Jekyll blog in minutes, without touching the command line. | 2024-08-19T16:05:35Z |
+| 71 | [odoo](https://github.com/odoo/odoo) | 56194 | 34441 | Python | 3925 | Odoo. Open Source Apps To Grow Your Business. | 2026-11-29T19:35:47Z |
+| 72 | [simple-java-maven-app](https://github.com/jenkins-docs/simple-java-maven-app) | 544 | 33842 | Shell | 0 | For an introductory tutorial on how to use Jenkins to build a simple Java application with Maven. | 2026-11-03T21:53:28Z |
+| 73 | [vue](https://github.com/vuejs/vue) | 212565 | 33653 | TypeScript | 368 | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core | 2024-10-10T07:24:15Z |
+| 74 | [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184853 | 33300 | None | 0 | A book series (2 published editions) on the JS language. | 2026-10-31T16:14:40Z |
+| 75 | [next.js](https://github.com/vercel/next.js) | 143840 | 32648 | JavaScript | 1146 | The React Framework | 2026-11-29T19:57:59Z |
+| 76 | [material-ui](https://github.com/mui/material-ui) | 99424 | 32449 | JavaScript | 1394 | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. | 2026-11-29T12:19:56Z |
+| 77 | [flutter](https://github.com/flutter/flutter) | 181466 | 31970 | Dart | 12862 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-11-28T00:53:00Z |
+| 78 | [LibreTV](https://github.com/LibreSpark/LibreTV) | 26178 | 31845 | TypeScript | 13 | 一分钟搭建影视站，支持Docker等部署方式 | 2026-11-18T12:24:34Z |
+| 79 | [BPB-Worker-Panel](https://github.com/bia-pain-bache/BPB-Worker-Panel) | 13929 | 31525 | TypeScript | 27 | A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores. | 2026-07-20T13:07:08Z |
+| 80 | [opencode](https://github.com/anomalyco/opencode) | 229978 | 31353 | TypeScript | 2848 | The open source coding agent. | 2026-11-29T19:59:28Z |
+| 81 | [spring-petclinic](https://github.com/spring-projects/spring-petclinic) | 9684 | 31290 | CSS | 3 | A sample Spring-based application | 2026-11-28T17:35:40Z |
+| 82 | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165416 | 30978 | Python | 2427 | Stable Diffusion web UI | 2026-03-02T07:00:53Z |
+| 83 | [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196770 | 30951 | JavaScript | 146 | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | 2026-07-26T02:43:08Z |
 | 84 | [courses](https://github.com/DataScienceSpecialization/courses) | 4161 | 30854 | HTML | 27 | Course materials for the Data Science Specialization: https://www.coursera.org/specialization/jhudatascience/1 | 2021-03-30T06:51:57Z |
-| 85 | [pytorch](https://github.com/pytorch/pytorch) | 105700 | 30628 | Python | 14573 | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 2026-11-28T19:59:18Z |
-| 86 | [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | 51495 | 30286 | TypeScript | 564 | The repository for high quality TypeScript type definitions. | 2026-11-28T06:55:39Z |
-| 87 | [vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | 90080 | 30143 | Vue | 1253 | :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin | 2024-10-24T11:25:46Z |
-| 88 | [MoonTV](https://github.com/samqin123/MoonTV) | 2159 | 29849 | TypeScript | 0 | None | 2026-11-12T17:58:07Z |
-| 89 | [mall](https://github.com/macrozheng/mall) | 85089 | 29803 | Java | 11 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。 | 2026-09-15T02:34:44Z |
-| 90 | [spark](https://github.com/apache/spark) | 44666 | 29542 | Scala | 32 | Apache Spark - A unified analytics engine for large-scale data processing | 2026-11-28T13:13:20Z |
-| 91 | [superpowers](https://github.com/obra/superpowers) | 328983 | 29265 | Shell | 210 | An agentic skills framework & software development methodology that works. | 2026-11-28T05:13:56Z |
-| 92 | [awesome-python](https://github.com/vinta/awesome-python) | 337715 | 29155 | Python | 0 | The definitive list that answers "I want to do X in Python, which tool should I use?" | 2026-11-28T10:05:54Z |
-| 93 | [dotfiles](https://github.com/lewagon/dotfiles) | 21904 | 29139 | Shell | 1 | Default configuration for Le Wagon's students | 2026-10-23T18:51:34Z |
-| 94 | [git](https://github.com/git/git) | 64539 | 28713 | C | 0 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | 2026-11-28T02:18:08Z |
-| 95 | [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | 119725 | 28232 | None | 0 | :books: 免费的计算机编程类中文书籍，欢迎投稿 | 2026-07-29T00:39:06Z |
-| 96 | [jbbmo-Introduction-to-Git-and-GitHub](https://github.com/ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub) | 86 | 28177 | Python | 14 | Introduction to Git and GitHub | 2024-08-21T13:03:30Z |
-| 97 | [skills](https://github.com/mattpocock/skills) | 334688 | 28160 | Shell | 227 | Skills for Real Engineers. Straight from my .agents directory. | 2026-11-27T17:07:54Z |
-| 98 | [angular](https://github.com/angular/angular) | 101504 | 28069 | TypeScript | 833 | Deliver web apps with confidence 🚀 | 2026-11-25T18:43:02Z |
-| 99 | [agency-agents](https://github.com/msitarzewski/agency-agents) | 170913 | 27791 | Shell | 40 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. | 2026-11-09T00:27:04Z |
-| 100 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68351 | 27720 | Python | 1534 | scikit-learn: machine learning in Python | 2026-11-28T17:22:44Z |
+| 85 | [pytorch](https://github.com/pytorch/pytorch) | 105744 | 30632 | Python | 14593 | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 2026-11-29T19:57:55Z |
+| 86 | [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | 51496 | 30285 | TypeScript | 564 | The repository for high quality TypeScript type definitions. | 2026-11-28T06:55:39Z |
+| 87 | [vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | 90080 | 30141 | Vue | 1253 | :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin | 2024-10-24T11:25:46Z |
+| 88 | [MoonTV](https://github.com/samqin123/MoonTV) | 2160 | 29846 | TypeScript | 0 | None | 2026-11-12T17:58:07Z |
+| 89 | [mall](https://github.com/macrozheng/mall) | 85089 | 29802 | Java | 11 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。 | 2026-09-15T02:34:44Z |
+| 90 | [spark](https://github.com/apache/spark) | 44677 | 29542 | Scala | 32 | Apache Spark - A unified analytics engine for large-scale data processing | 2026-11-29T17:34:44Z |
+| 91 | [superpowers](https://github.com/obra/superpowers) | 329762 | 29371 | Shell | 211 | An agentic skills framework & software development methodology that works. | 2026-11-28T05:13:56Z |
+| 92 | [awesome-python](https://github.com/vinta/awesome-python) | 337958 | 29165 | Python | 0 | The definitive list that answers "I want to do X in Python, which tool should I use?" | 2026-11-28T23:04:26Z |
+| 93 | [dotfiles](https://github.com/lewagon/dotfiles) | 21904 | 29136 | Shell | 1 | Default configuration for Le Wagon's students | 2026-10-23T18:51:34Z |
+| 94 | [git](https://github.com/git/git) | 64553 | 28718 | C | 0 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | 2026-11-29T06:19:42Z |
+| 95 | [skills](https://github.com/mattpocock/skills) | 335449 | 28245 | Shell | 226 | Skills for Real Engineers. Straight from my .agents directory. | 2026-11-29T14:40:08Z |
+| 96 | [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | 119732 | 28236 | None | 0 | :books: 免费的计算机编程类中文书籍，欢迎投稿 | 2026-07-29T00:39:06Z |
+| 97 | [jbbmo-Introduction-to-Git-and-GitHub](https://github.com/ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub) | 86 | 28173 | Python | 14 | Introduction to Git and GitHub | 2024-08-21T13:03:30Z |
+| 98 | [angular](https://github.com/angular/angular) | 101603 | 28063 | TypeScript | 834 | Deliver web apps with confidence 🚀 | 2026-11-25T18:43:02Z |
+| 99 | [agency-agents](https://github.com/msitarzewski/agency-agents) | 171638 | 27941 | Shell | 40 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. | 2026-11-09T00:27:04Z |
+| 100 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68381 | 27724 | Python | 1534 | scikit-learn: machine learning in Python | 2026-11-28T17:22:44Z |
 
