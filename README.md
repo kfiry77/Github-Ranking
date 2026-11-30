@@ -3,7 +3,7 @@
 
 **A list of the most github stars and forks repositories.**
 
-*Last Automatic Update Time: 2026-11-29T20:04:28Z*
+*Last Automatic Update Time: 2026-11-30T20:05:04Z*
 
 ## Table of Contents
 
@@ -49,16 +49,16 @@ This is top 10, for more click **[Top 100 Stars](Top100/Top-100-stars.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566387 | 52897 | Markdown | 276 | Master programming by recreating your favorite technologies from scratch. | 2026-11-19T05:32:02Z |
-| 2 | [awesome](https://github.com/sindresorhus/awesome) | 544896 | 38762 | None | 15 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | 2026-09-02T02:10:47Z |
-| 3 | [public-apis](https://github.com/public-apis/public-apis) | 502080 | 56575 | Python | 79 | A collective list of free APIs | 2026-11-29T16:12:05Z |
-| 4 | [rea](https://github.com/morluto/rea) | 483189 | 117232 | TypeScript | 603 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-29T19:51:13Z |
-| 5 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459735 | 47351 | TypeScript | 84 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-27T12:00:14Z |
-| 6 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402467 | 67296 | Python | 38 | :books: Freely available programming books | 2026-11-27T01:01:33Z |
-| 7 | [openclaw](https://github.com/openclaw/openclaw) | 395436 | 83032 | TypeScript | 5488 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-29T19:59:44Z |
-| 8 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379727 | 59431 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
-| 9 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373031 | 45520 | TypeScript | 1 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-27T18:47:20Z |
-| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365199 | 85290 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
+| 1 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566577 | 52918 | Markdown | 276 | Master programming by recreating your favorite technologies from scratch. | 2026-11-19T05:32:02Z |
+| 2 | [awesome](https://github.com/sindresorhus/awesome) | 545432 | 38772 | None | 15 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | 2026-09-02T02:10:47Z |
+| 3 | [public-apis](https://github.com/public-apis/public-apis) | 502251 | 56612 | Python | 78 | A collective list of free APIs | 2026-11-30T03:49:51Z |
+| 4 | [rea](https://github.com/morluto/rea) | 484622 | 117510 | TypeScript | 576 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-30T19:20:18Z |
+| 5 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459771 | 47354 | TypeScript | 81 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-30T15:28:16Z |
+| 6 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402529 | 67312 | Python | 39 | :books: Freely available programming books | 2026-11-30T19:27:03Z |
+| 7 | [openclaw](https://github.com/openclaw/openclaw) | 395481 | 83032 | TypeScript | 5474 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-30T19:59:47Z |
+| 8 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379857 | 59434 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
+| 9 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373092 | 45526 | TypeScript | 3 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-30T19:47:11Z |
+| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365238 | 85287 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
 
 
 ## Most Forks
@@ -67,16 +67,16 @@ This is top 10, for more click **[Top 100 Forks](Top100/Top-100-forks.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [datasharing](https://github.com/jtleek/datasharing) | 6803 | 241332 | None | 308 | The Leek group guide to data sharing  | 2024-08-07T08:29:32Z |
-| 2 | [Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14253 | 161773 | HTML | 2857 | This repo is for demonstration purposes only. | 2024-08-21T15:25:42Z |
-| 3 | [ProgrammingAssignment2](https://github.com/rdpeng/ProgrammingAssignment2) | 898 | 143071 | R | 204 | Repository for Programming Assignment 2 for R Programming on Coursera | 2024-08-14T21:14:33Z |
-| 4 | [rea](https://github.com/morluto/rea) | 483189 | 117232 | TypeScript | 603 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-29T19:51:13Z |
-| 5 | [first-contributions](https://github.com/firstcontributions/first-contributions) | 57041 | 113417 | None | 45 | 🚀✨ Help beginners to contribute to open source projects | 2026-11-29T19:41:51Z |
-| 6 | [claw-code](https://github.com/ultraworkers/claw-code) | 194701 | 107013 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-29T03:13:11Z |
-| 7 | [css-exercises](https://github.com/TheOdinProject/css-exercises) | 2748 | 94737 | HTML | 0 | None | 2026-10-18T23:47:55Z |
-| 8 | [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29844 | 86970 | Jupyter Notebook | 156 | Course Files for Complete Python 3 Bootcamp Course on Udemy | 2025-06-24T04:54:16Z |
-| 9 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85787 | Groovy | 72 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
-| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365199 | 85290 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
+| 1 | [datasharing](https://github.com/jtleek/datasharing) | 6804 | 241321 | None | 308 | The Leek group guide to data sharing  | 2024-08-07T08:29:32Z |
+| 2 | [Spoon-Knife](https://github.com/octocat/Spoon-Knife) | 14254 | 161803 | HTML | 2858 | This repo is for demonstration purposes only. | 2024-08-21T15:25:42Z |
+| 3 | [ProgrammingAssignment2](https://github.com/rdpeng/ProgrammingAssignment2) | 898 | 143068 | R | 204 | Repository for Programming Assignment 2 for R Programming on Coursera | 2024-08-14T21:14:33Z |
+| 4 | [rea](https://github.com/morluto/rea) | 484622 | 117510 | TypeScript | 576 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-30T19:20:18Z |
+| 5 | [first-contributions](https://github.com/firstcontributions/first-contributions) | 57054 | 113486 | None | 45 | 🚀✨ Help beginners to contribute to open source projects | 2026-11-30T18:17:45Z |
+| 6 | [claw-code](https://github.com/ultraworkers/claw-code) | 194690 | 106992 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-29T03:13:11Z |
+| 7 | [css-exercises](https://github.com/TheOdinProject/css-exercises) | 2748 | 94740 | HTML | 0 | None | 2026-10-18T23:47:55Z |
+| 8 | [Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29846 | 86971 | Jupyter Notebook | 156 | Course Files for Complete Python 3 Bootcamp Course on Udemy | 2025-06-24T04:54:16Z |
+| 9 | [SmartThingsPublic](https://github.com/SmartThingsCommunity/SmartThingsPublic) | 2673 | 85778 | Groovy | 72 | SmartThings open-source DeviceType Handlers and SmartApps code | 2023-07-18T18:42:27Z |
+| 10 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365238 | 85287 | None | 22 | A complete computer science study plan to become a software engineer. | 2026-11-07T16:03:02Z |
 
 
 ## ActionScript
@@ -85,16 +85,16 @@ This is top 10, for more click **[Top 100 Stars in ActionScript](Top100/ActionSc
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8063 | 608 | ActionScript | 29 | The source code to VVVVVV! http://thelettervsixtim.es/ | 2026-11-29T01:15:45Z |
+| 1 | [VVVVVV](https://github.com/TerryCavanagh/VVVVVV) | 8063 | 608 | ActionScript | 29 | The source code to VVVVVV! http://thelettervsixtim.es/ | 2026-11-29T20:09:05Z |
 | 2 | [open-source-flash](https://github.com/open-source-flash/open-source-flash) | 7315 | 112 | ActionScript | 25 | Petition to open source Flash and Shockwave spec | 2021-02-24T08:44:01Z |
-| 3 | [Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3130 | 813 | ActionScript | 77 | The Cross Platform Game Engine | 2026-10-10T18:06:19Z |
+| 3 | [Starling-Framework](https://github.com/Gamua/Starling-Framework) | 3129 | 813 | ActionScript | 77 | The Cross Platform Game Engine | 2026-10-10T18:06:19Z |
 | 4 | [webcamjs](https://github.com/jhuckaby/webcamjs) | 2509 | 1094 | ActionScript | 154 | HTML5 Webcam Image Capture Library with Flash Fallback | 2020-04-22T07:50:12Z |
 | 5 | [as3corelib](https://github.com/mikechambers/as3corelib) | 1506 | 450 | ActionScript | 107 |  An ActionScript 3 Library that contains a number of classes and utilities for working with ActionScript? 3. These include classes for MD5 and SHA 1 hashing, Image encoders, and JSON serialization as well as general String, Number and Date APIs. | 2024-08-18T20:22:14Z |
 | 6 | [mapgen2](https://github.com/amitp/mapgen2) | 1379 | 211 | ActionScript | 2 | Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates island maps with a focus on mountains, rivers, coastlines. | 2025-05-07T23:38:10Z |
 | 7 | [scratch-flash](https://github.com/scratchfoundation/scratch-flash) | 1358 | 523 | ActionScript | 0 | Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scratch found on the website. | 2019-02-05T18:30:34Z |
 | 8 | [flixel](https://github.com/AdamAtomic/flixel) | 1143 | 197 | ActionScript | 68 | flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over the last couple years, including Gravity Hook, Fathom and Canabalt.  It's primary function is to provide some useful base classes that you can extend to make your own game objects. | 2015-11-05T01:35:36Z |
 | 9 | [as3-signals](https://github.com/robertpenner/as3-signals) | 1063 | 198 | ActionScript | 4 | Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt.  | 2025-05-19T18:05:34Z |
-| 10 | [bfxr](https://github.com/increpare/bfxr) | 1027 | 92 | ActionScript | 10 | Flash + AIR sound effects generator.   Based on Sfxr. | 2025-04-17T12:18:05Z |
+| 10 | [bfxr](https://github.com/increpare/bfxr) | 1028 | 92 | ActionScript | 10 | Flash + AIR sound effects generator.   Based on Sfxr. | 2025-04-17T12:18:05Z |
 
 
 ## C
@@ -103,16 +103,16 @@ This is top 10, for more click **[Top 100 Stars in C](Top100/C.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [linux](https://github.com/torvalds/linux) | 257172 | 66789 | C | 0 | Linux kernel source tree | 2026-11-29T17:54:30Z |
-| 2 | [scrcpy](https://github.com/Genymobile/scrcpy) | 156101 | 14293 | C | 2852 | Display and control your Android device | 2026-11-26T20:25:25Z |
-| 3 | [PowerToys](https://github.com/microsoft/PowerToys) | 141546 | 8746 | C | 6986 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | 2026-11-29T04:06:29Z |
-| 4 | [Ventoy](https://github.com/ventoy/Ventoy) | 81218 | 5087 | C | 905 | A new bootable USB solution. | 2026-11-24T02:22:06Z |
-| 5 | [obs-studio](https://github.com/obsproject/obs-studio) | 80228 | 11407 | C | 858 | OBS Studio - Free and open source software for live streaming and screen recording | 2026-11-29T00:47:03Z |
-| 6 | [redis](https://github.com/redis/redis) | 77775 | 24977 | C | 2331 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. | 2026-11-28T19:18:22Z |
-| 7 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 68412 | 14788 | C | 0 | Mirror of https://git.ffmpeg.org/ffmpeg.git | 2026-11-29T15:56:47Z |
-| 8 | [git](https://github.com/git/git) | 64553 | 28718 | C | 0 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | 2026-11-29T06:19:42Z |
-| 9 | [colibri](https://github.com/JustVugg/colibri) | 54000 | 6540 | C | 54 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. | 2026-11-29T19:57:29Z |
-| 10 | [tmux](https://github.com/tmux/tmux) | 50694 | 3048 | C | 14 | tmux source code | 2026-11-29T12:31:34Z |
+| 1 | [linux](https://github.com/torvalds/linux) | 257281 | 66805 | C | 0 | Linux kernel source tree | 2026-11-29T22:26:13Z |
+| 2 | [scrcpy](https://github.com/Genymobile/scrcpy) | 156193 | 14303 | C | 2852 | Display and control your Android device | 2026-11-26T20:25:25Z |
+| 3 | [PowerToys](https://github.com/microsoft/PowerToys) | 141582 | 8749 | C | 6986 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | 2026-11-30T19:49:47Z |
+| 4 | [Ventoy](https://github.com/ventoy/Ventoy) | 81278 | 5093 | C | 906 | A new bootable USB solution. | 2026-11-24T02:22:06Z |
+| 5 | [obs-studio](https://github.com/obsproject/obs-studio) | 80308 | 11417 | C | 860 | OBS Studio - Free and open source software for live streaming and screen recording | 2026-11-29T00:47:03Z |
+| 6 | [redis](https://github.com/redis/redis) | 77819 | 24979 | C | 2331 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. | 2026-11-30T19:12:45Z |
+| 7 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | 68534 | 14806 | C | 0 | Mirror of https://git.ffmpeg.org/ffmpeg.git | 2026-11-30T18:17:25Z |
+| 8 | [git](https://github.com/git/git) | 64568 | 28715 | C | 0 | Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements. | 2026-11-30T16:49:03Z |
+| 9 | [colibri](https://github.com/JustVugg/colibri) | 54111 | 6532 | C | 55 | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. | 2026-11-30T19:09:58Z |
+| 10 | [tmux](https://github.com/tmux/tmux) | 50711 | 3052 | C | 15 | tmux source code | 2026-11-30T17:43:13Z |
 
 
 ## C\#
@@ -121,16 +121,16 @@ This is top 10, for more click **[Top 100 Stars in C\#](Top100/CSharp.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [v2rayN](https://github.com/2dust/v2rayN) | 121740 | 16433 | C# | 13 | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | 2026-11-28T06:15:03Z |
-| 2 | [jellyfin](https://github.com/jellyfin/jellyfin) | 59896 | 5901 | C# | 538 | The Free Software Media System - Server Backend & API | 2026-11-29T10:01:44Z |
-| 3 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59479 | 16095 | C# | 187 | A C# port of shadowsocks | 2025-01-01T08:09:55Z |
-| 4 | [PowerShell](https://github.com/PowerShell/PowerShell) | 56375 | 8568 | C# | 1316 | PowerShell for every system! | 2026-11-29T03:12:58Z |
-| 5 | [Files](https://github.com/files-community/Files) | 46883 | 3064 | C# | 426 | A modern file manager that helps users organize their files and folders. | 2026-11-26T21:01:46Z |
-| 6 | [ShareX](https://github.com/ShareX/ShareX) | 41497 | 4120 | C# | 638 | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. | 2026-11-29T00:11:20Z |
-| 7 | [RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39457 | 4123 | C# | 59 | :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） | 2026-11-17T06:18:04Z |
-| 8 | [aspnetcore](https://github.com/dotnet/aspnetcore) | 38553 | 11435 | C# | 4011 | ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux. | 2026-11-29T18:11:53Z |
-| 9 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33667 | 2306 | C# | 36 | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required. | 2026-11-20T06:12:44Z |
-| 10 | [Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33656 | 1536 | C# | 15 | Advanced UX and interoperability extension for Wand (WeMod) app | 2026-11-20T19:30:03Z |
+| 1 | [v2rayN](https://github.com/2dust/v2rayN) | 121818 | 16439 | C# | 14 | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | 2026-11-30T18:48:02Z |
+| 2 | [jellyfin](https://github.com/jellyfin/jellyfin) | 59939 | 5908 | C# | 542 | The Free Software Media System - Server Backend & API | 2026-11-30T19:06:36Z |
+| 3 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59480 | 16091 | C# | 187 | A C# port of shadowsocks | 2025-01-01T08:09:55Z |
+| 4 | [PowerShell](https://github.com/PowerShell/PowerShell) | 56377 | 8569 | C# | 1317 | PowerShell for every system! | 2026-11-30T18:40:35Z |
+| 5 | [Files](https://github.com/files-community/Files) | 46902 | 3068 | C# | 422 | A modern file manager that helps users organize their files and folders. | 2026-11-29T23:30:25Z |
+| 6 | [ShareX](https://github.com/ShareX/ShareX) | 41533 | 4123 | C# | 638 | ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations. | 2026-11-30T00:34:27Z |
+| 7 | [RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39474 | 4124 | C# | 59 | :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） | 2026-11-17T06:18:04Z |
+| 8 | [aspnetcore](https://github.com/dotnet/aspnetcore) | 38552 | 11434 | C# | 4006 | ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux. | 2026-11-30T18:12:33Z |
+| 9 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33697 | 2310 | C# | 36 | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required. | 2026-11-20T06:12:44Z |
+| 10 | [Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33657 | 1625 | C# | 15 | Advanced UX and interoperability extension for Wand (WeMod) app | 2026-11-20T19:30:03Z |
 
 
 ## C\+\+
@@ -139,16 +139,16 @@ This is top 10, for more click **[Top 100 Stars in C\+\+](Top100/CPP.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [tensorflow](https://github.com/tensorflow/tensorflow) | 201835 | 77299 | C++ | 405 | An Open Source Machine Learning Framework for Everyone | 2026-11-29T19:03:12Z |
-| 2 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 136623 | 26263 | C++ | 707 | LLM inference in C/C++ | 2026-11-29T18:54:34Z |
-| 3 | [react-native](https://github.com/react/react-native) | 127027 | 25442 | C++ | 794 | A framework for building native applications using React | 2026-11-29T18:16:36Z |
-| 4 | [electron](https://github.com/electron/electron) | 124196 | 17919 | C++ | 643 | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS | 2026-11-29T19:12:44Z |
-| 5 | [godot](https://github.com/godotengine/godot) | 121168 | 27715 | C++ | 13441 | Godot Engine – Multi-platform 2D and 3D game engine | 2026-11-26T23:52:18Z |
-| 6 | [terminal](https://github.com/microsoft/terminal) | 105557 | 9764 | C++ | 1702 | The new Windows Terminal and the original Windows console host, all in the same place! | 2026-11-28T03:04:04Z |
-| 7 | [opencv](https://github.com/opencv/opencv) | 91767 | 57143 | C++ | 2598 | Open Source Computer Vision Library | 2026-11-29T17:51:47Z |
-| 8 | [bitcoin](https://github.com/bitcoin/bitcoin) | 90781 | 39449 | C++ | 352 | Bitcoin Core integration/staging tree | 2026-11-27T20:04:37Z |
-| 9 | [tesseract](https://github.com/tesseract-ocr/tesseract) | 77712 | 10931 | C++ | 427 | Tesseract Open Source OCR Engine (main repository) | 2026-11-26T17:22:14Z |
-| 10 | [gpt4all](https://github.com/nomic-ai/gpt4all) | 77337 | 8257 | C++ | 730 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. | 2025-05-27T20:05:19Z |
+| 1 | [tensorflow](https://github.com/tensorflow/tensorflow) | 201879 | 77305 | C++ | 406 | An Open Source Machine Learning Framework for Everyone | 2026-11-30T19:58:45Z |
+| 2 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | 136764 | 26311 | C++ | 719 | LLM inference in C/C++ | 2026-11-30T19:25:27Z |
+| 3 | [react-native](https://github.com/react/react-native) | 127030 | 25444 | C++ | 793 | A framework for building native applications using React | 2026-11-30T18:52:34Z |
+| 4 | [electron](https://github.com/electron/electron) | 124216 | 17924 | C++ | 644 | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS | 2026-11-30T17:36:01Z |
+| 5 | [godot](https://github.com/godotengine/godot) | 121231 | 27730 | C++ | 13433 | Godot Engine – Multi-platform 2D and 3D game engine | 2026-11-30T14:49:42Z |
+| 6 | [terminal](https://github.com/microsoft/terminal) | 105569 | 9767 | C++ | 1701 | The new Windows Terminal and the original Windows console host, all in the same place! | 2026-11-30T17:52:09Z |
+| 7 | [opencv](https://github.com/opencv/opencv) | 91786 | 57144 | C++ | 2599 | Open Source Computer Vision Library | 2026-11-30T17:08:12Z |
+| 8 | [bitcoin](https://github.com/bitcoin/bitcoin) | 90786 | 39454 | C++ | 356 | Bitcoin Core integration/staging tree | 2026-11-30T16:42:14Z |
+| 9 | [tesseract](https://github.com/tesseract-ocr/tesseract) | 77731 | 10935 | C++ | 428 | Tesseract Open Source OCR Engine (main repository) | 2026-11-30T06:56:35Z |
+| 10 | [gpt4all](https://github.com/nomic-ai/gpt4all) | 77334 | 8260 | C++ | 730 | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. | 2025-05-27T20:05:19Z |
 
 
 ## Clojure
@@ -157,16 +157,16 @@ This is top 10, for more click **[Top 100 Stars in Clojure](Top100/Clojure.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [FiraCode](https://github.com/tonsky/FiraCode) | 82217 | 3200 | Clojure | 423 | Free monospaced font with programming ligatures | 2026-11-18T21:00:47Z |
-| 2 | [penpot](https://github.com/penpot/penpot) | 62904 | 4493 | Clojure | 847 | Penpot: The open-source design platform for Product teams that need scalable collaboration. | 2026-11-29T12:53:04Z |
-| 3 | [metabase](https://github.com/metabase/metabase) | 50667 | 7070 | Clojure | 4138 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | 2026-11-29T19:47:55Z |
-| 4 | [logseq](https://github.com/logseq/logseq) | 45751 | 2886 | Clojure | 784 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | 2026-11-29T18:03:41Z |
-| 5 | [LightTable](https://github.com/LightTable/LightTable) | 11683 | 907 | Clojure | 164 | The Light Table IDE ⛺ | 2022-06-17T00:20:21Z |
+| 1 | [FiraCode](https://github.com/tonsky/FiraCode) | 82221 | 3201 | Clojure | 420 | Free monospaced font with programming ligatures | 2026-11-30T15:28:07Z |
+| 2 | [penpot](https://github.com/penpot/penpot) | 62961 | 4500 | Clojure | 849 | Penpot: The open-source design platform for Product teams that need scalable collaboration. | 2026-11-30T17:53:33Z |
+| 3 | [metabase](https://github.com/metabase/metabase) | 50683 | 7070 | Clojure | 4116 | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | 2026-11-30T19:58:54Z |
+| 4 | [logseq](https://github.com/logseq/logseq) | 45765 | 2888 | Clojure | 784 | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | 2026-11-30T19:53:12Z |
+| 5 | [LightTable](https://github.com/LightTable/LightTable) | 11684 | 907 | Clojure | 164 | The Light Table IDE ⛺ | 2022-06-17T00:20:21Z |
 | 6 | [clojurescript](https://github.com/clojure/clojurescript) | 9392 | 787 | Clojure | 0 | Clojure to JS compiler | 2026-11-22T21:16:32Z |
-| 7 | [jepsen](https://github.com/jepsen-io/jepsen) | 7607 | 760 | Clojure | 68 | A framework for distributed systems verification, with fault injection | 2026-11-29T19:35:28Z |
+| 7 | [jepsen](https://github.com/jepsen-io/jepsen) | 7609 | 760 | Clojure | 68 | A framework for distributed systems verification, with fault injection | 2026-11-29T19:35:28Z |
 | 8 | [leiningen](https://github.com/technomancy/leiningen) | 7291 | 1552 | Clojure | 0 | Moved to Codeberg; this is a temporary convenience mirror | 2026-11-11T06:48:43Z |
 | 9 | [om](https://github.com/omcljs/om) | 6613 | 351 | Clojure | 68 | ClojureScript interface to Facebook's React | 2020-08-17T12:30:25Z |
-| 10 | [athens](https://github.com/athensresearch/athens) | 6296 | 395 | Clojure | 295 | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | 2023-02-03T12:32:15Z |
+| 10 | [athens](https://github.com/athensresearch/athens) | 6298 | 394 | Clojure | 295 | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | 2023-02-03T12:32:15Z |
 
 
 ## CoffeeScript
@@ -175,10 +175,10 @@ This is top 10, for more click **[Top 100 Stars in CoffeeScript](Top100/CoffeeSc
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22604 | 3653 | CoffeeScript | 803 | No longer maintained, see pinned issues | 2024-12-27T12:00:30Z |
-| 2 | [mojs](https://github.com/mojs/mojs) | 18953 | 909 | CoffeeScript | 37 | The motion graphics toolbelt for the web | 2026-07-30T16:54:33Z |
-| 3 | [coffeescript](https://github.com/jashkenas/coffeescript) | 16595 | 1974 | CoffeeScript | 75 | Unfancy JavaScript | 2026-10-25T18:33:28Z |
-| 4 | [zxcvbn](https://github.com/dropbox/zxcvbn) | 16095 | 1004 | CoffeeScript | 120 | Low-Budget Password Strength Estimation | 2024-08-19T09:54:34Z |
+| 1 | [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | 22603 | 3653 | CoffeeScript | 803 | No longer maintained, see pinned issues | 2024-12-27T12:00:30Z |
+| 2 | [mojs](https://github.com/mojs/mojs) | 18954 | 910 | CoffeeScript | 37 | The motion graphics toolbelt for the web | 2026-07-30T16:54:33Z |
+| 3 | [coffeescript](https://github.com/jashkenas/coffeescript) | 16596 | 1973 | CoffeeScript | 75 | Unfancy JavaScript | 2026-10-25T18:33:28Z |
+| 4 | [zxcvbn](https://github.com/dropbox/zxcvbn) | 16096 | 1004 | CoffeeScript | 120 | Low-Budget Password Strength Estimation | 2024-08-19T09:54:34Z |
 | 5 | [dynamics.js](https://github.com/michaelvillar/dynamics.js) | 7531 | 398 | CoffeeScript | 8 | Javascript library to create physics-based animations | 2019-02-26T06:19:21Z |
 | 6 | [morris.js](https://github.com/morrisjs/morris.js) | 6862 | 1187 | CoffeeScript | 283 | Pretty time-series line graphs | 2021-10-07T12:56:12Z |
 | 7 | [At.js](https://github.com/ichord/At.js) | 5231 | 648 | CoffeeScript | 149 | Add Github like mentions autocomplete to your application. | 2021-11-18T12:53:24Z |
@@ -193,16 +193,16 @@ This is top 10, for more click **[Top 100 Stars in CSS](Top100/CSS.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [animate.css](https://github.com/animate-css/animate.css) | 83082 | 16000 | CSS | 50 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | 2024-07-29T19:34:21Z |
-| 2 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65344 | 3987 | CSS | 26 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more | 2026-10-17T22:06:24Z |
-| 3 | [hallmark](https://github.com/Nutlope/hallmark) | 62884 | 3477 | CSS | 31 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 2026-11-11T11:56:16Z |
-| 4 | [normalize.css](https://github.com/necolas/normalize.css) | 53481 | 10242 | CSS | 57 | A modern alternative to CSS resets | 2024-06-12T20:36:06Z |
-| 5 | [bulma](https://github.com/jgthms/bulma) | 50026 | 3850 | CSS | 343 | Modern CSS framework based on Flexbox | 2026-11-24T01:29:23Z |
-| 6 | [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) | 45506 | 5552 | CSS | 240 | The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++ | 2026-11-02T16:17:44Z |
-| 7 | [50projects50days](https://github.com/bradtraversy/50projects50days) | 40634 | 9692 | CSS | 0 | 50+ mini web projects using HTML, CSS & JS | 2025-02-26T13:49:39Z |
-| 8 | [awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40019 | 3335 | CSS | 0 | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 | 2026-11-27T21:46:56Z |
-| 9 | [freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | 37787 | 1414 | CSS | 143 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. | 2023-07-16T16:48:59Z |
-| 10 | [hangzhou_house_knowledge](https://github.com/houshanren/hangzhou_house_knowledge) | 26842 | 5148 | CSS | 98 | 2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the experience at hangzhou in 2017 to all the people. It's not easy to buy a own house, so I hope that it would be useful to everyone. | 2022-02-28T10:57:30Z |
+| 1 | [animate.css](https://github.com/animate-css/animate.css) | 83089 | 15988 | CSS | 50 | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | 2024-07-29T19:34:21Z |
+| 2 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65349 | 3985 | CSS | 26 | Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more | 2026-10-17T22:06:24Z |
+| 3 | [hallmark](https://github.com/Nutlope/hallmark) | 63530 | 3526 | CSS | 31 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 2026-11-11T11:56:16Z |
+| 4 | [normalize.css](https://github.com/necolas/normalize.css) | 53479 | 10240 | CSS | 57 | A modern alternative to CSS resets | 2024-06-12T20:36:06Z |
+| 5 | [bulma](https://github.com/jgthms/bulma) | 50027 | 3850 | CSS | 343 | Modern CSS framework based on Flexbox | 2026-11-24T01:29:23Z |
+| 6 | [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) | 45507 | 5550 | CSS | 240 | The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++ | 2026-11-02T16:17:44Z |
+| 7 | [50projects50days](https://github.com/bradtraversy/50projects50days) | 40631 | 9691 | CSS | 0 | 50+ mini web projects using HTML, CSS & JS | 2025-02-26T13:49:39Z |
+| 8 | [awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40056 | 3338 | CSS | 0 | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 | 2026-11-27T21:46:56Z |
+| 9 | [freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | 37788 | 1414 | CSS | 143 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. | 2023-07-16T16:48:59Z |
+| 10 | [hangzhou_house_knowledge](https://github.com/houshanren/hangzhou_house_knowledge) | 26843 | 5146 | CSS | 98 | 2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the experience at hangzhou in 2017 to all the people. It's not easy to buy a own house, so I hope that it would be useful to everyone. | 2022-02-28T10:57:30Z |
 
 
 ## Dart
@@ -211,16 +211,16 @@ This is top 10, for more click **[Top 100 Stars in Dart](Top100/Dart.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [flutter](https://github.com/flutter/flutter) | 181466 | 31970 | Dart | 12862 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-11-28T00:53:00Z |
-| 2 | [localsend](https://github.com/localsend/localsend) | 101470 | 5880 | Dart | 909 | An open-source cross-platform alternative to AirDrop | 2026-11-24T15:18:45Z |
-| 3 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 79759 | 6403 | Dart | 969 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | 2026-11-15T11:08:51Z |
-| 4 | [FlClash](https://github.com/concord-net/FlClash) | 66345 | 4415 | Dart | 97 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | 2026-11-26T07:58:26Z |
-| 5 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | 62070 | 6949 | Dart | 0 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | 2026-09-03T04:34:54Z |
-| 6 | [Kazumi](https://github.com/Predidit/Kazumi) | 44622 | 1554 | Dart | 670 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | 2026-11-29T11:19:32Z |
-| 7 | [hiddify-app](https://github.com/hiddify/hiddify-app) | 34585 | 3284 | Dart | 117 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. | 2026-11-26T11:26:30Z |
-| 8 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34547 | 1665 | Dart | 1122 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | 2026-11-29T19:32:14Z |
-| 9 | [ente](https://github.com/ente/ente) | 30638 | 1957 | Dart | 167 | 💚 End-to-end encrypted cloud for everything. | 2026-11-29T12:02:24Z |
-| 10 | [flutter-go](https://github.com/alibaba/flutter-go) | 23612 | 3739 | Dart | 0 | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | 2023-12-11T20:49:42Z |
+| 1 | [flutter](https://github.com/flutter/flutter) | 181495 | 31979 | Dart | 12854 | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | 2026-11-30T19:54:18Z |
+| 2 | [localsend](https://github.com/localsend/localsend) | 101618 | 5892 | Dart | 913 | An open-source cross-platform alternative to AirDrop | 2026-11-24T15:18:45Z |
+| 3 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 79808 | 6409 | Dart | 970 | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | 2026-11-15T11:08:51Z |
+| 4 | [FlClash](https://github.com/concord-net/FlClash) | 66660 | 4441 | Dart | 102 | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | 2026-11-26T07:58:26Z |
+| 5 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | 62081 | 6950 | Dart | 0 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. | 2026-09-03T04:34:54Z |
+| 6 | [Kazumi](https://github.com/Predidit/Kazumi) | 44819 | 1558 | Dart | 671 | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | 2026-11-29T11:19:32Z |
+| 7 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 35169 | 1692 | Dart | 1150 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | 2026-11-30T16:43:35Z |
+| 8 | [hiddify-app](https://github.com/hiddify/hiddify-app) | 34649 | 3290 | Dart | 122 | Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. | 2026-11-26T11:26:30Z |
+| 9 | [ente](https://github.com/ente/ente) | 30676 | 1955 | Dart | 167 | 💚 End-to-end encrypted cloud for everything. | 2026-11-30T14:19:25Z |
+| 10 | [flutter-go](https://github.com/alibaba/flutter-go) | 23611 | 3737 | Dart | 0 | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | 2023-12-11T20:49:42Z |
 
 
 ## DM
@@ -229,16 +229,16 @@ This is top 10, for more click **[Top 100 Stars in DM](Top100/DM.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [tgstation](https://github.com/tgstation/tgstation) | 1942 | 5360 | DM | 2390 | The /tg/station branch of SS13. | 2026-11-28T22:37:32Z |
-| 2 | [Paradise](https://github.com/ParadiseSS13/Paradise) | 451 | 1327 | DM | 895 | Paradise Station's GitHub main repository. | 2026-11-29T17:58:01Z |
+| 1 | [tgstation](https://github.com/tgstation/tgstation) | 1944 | 5360 | DM | 2394 | The /tg/station branch of SS13. | 2026-11-30T19:30:30Z |
+| 2 | [Paradise](https://github.com/ParadiseSS13/Paradise) | 451 | 1327 | DM | 896 | Paradise Station's GitHub main repository. | 2026-11-30T07:14:19Z |
 | 3 | [Baystation12](https://github.com/Baystation12/Baystation12) | 423 | 1686 | DM | 105 | Baystation's flavor of Space Station 13 | 2026-11-27T16:32:41Z |
-| 4 | [goonstation](https://github.com/goonstation/goonstation) | 412 | 1838 | DM | 3406 | Repository for the Goonstation branch of SS13 | 2026-11-29T18:58:38Z |
-| 5 | [vgstation13](https://github.com/vgstation-coders/vgstation13) | 275 | 553 | DM | 3212 | Butts | 2026-11-29T18:22:38Z |
+| 4 | [goonstation](https://github.com/goonstation/goonstation) | 412 | 1838 | DM | 3404 | Repository for the Goonstation branch of SS13 | 2026-11-30T14:35:14Z |
+| 5 | [vgstation13](https://github.com/vgstation-coders/vgstation13) | 275 | 553 | DM | 3212 | Butts | 2026-11-30T10:27:51Z |
 | 6 | [BeeStation-Hornet](https://github.com/BeeStation/BeeStation-Hornet) | 217 | 733 | DM | 334 | 99.95% station. 0.05% bees | 2026-11-29T15:00:36Z |
 | 7 | [blog](https://github.com/erbing/blog) | 205 | 40 | DM | 0 | 前端基础积累 / 新技术 / Vue / React / H5 / 奇怪的BUG / 面试 / 招聘 | 2020-04-01T16:58:50Z |
 | 8 | [TerraGov-Marine-Corps](https://github.com/tgstation/TerraGov-Marine-Corps) | 190 | 928 | DM | 174 | TGMC: TerraGov Marine Corps, a SS13 mod | 2026-11-28T16:44:31Z |
-| 9 | [cmss13](https://github.com/cmss13-devs/cmss13) | 172 | 949 | DM | 702 | Contains the code for CM-SS13 | 2026-11-29T18:24:55Z |
-| 10 | [Aurora.3](https://github.com/Aurorastation/Aurora.3) | 162 | 564 | DM | 76 | The code for Aurorastation's new base, forked from Baystation12. | 2026-11-29T18:41:39Z |
+| 9 | [cmss13](https://github.com/cmss13-devs/cmss13) | 172 | 949 | DM | 703 | Contains the code for CM-SS13 | 2026-11-30T18:17:47Z |
+| 10 | [Aurora.3](https://github.com/Aurorastation/Aurora.3) | 162 | 563 | DM | 81 | The code for Aurorastation's new base, forked from Baystation12. | 2026-11-30T07:44:32Z |
 
 
 ## Elixir
@@ -247,16 +247,16 @@ This is top 10, for more click **[Top 100 Stars in Elixir](Top100/Elixir.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [anoma](https://github.com/anoma/anoma) | 33516 | 4113 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15T14:56:43Z |
-| 2 | [analytics](https://github.com/plausible/analytics) | 29971 | 1951 | Elixir | 23 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | 2026-11-27T11:13:20Z |
-| 3 | [symphony](https://github.com/openai/symphony) | 28211 | 2908 | Elixir | 0 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | 2026-09-15T22:14:59Z |
-| 4 | [elixir](https://github.com/elixir-lang/elixir) | 26793 | 3634 | Elixir | 14 | Simple from zero to scale | 2026-11-29T08:54:20Z |
-| 5 | [phoenix](https://github.com/phoenixframework/phoenix) | 23263 | 3148 | Elixir | 19 | Peace of mind from prototype to production | 2026-11-26T12:26:45Z |
-| 6 | [awesome-elixir](https://github.com/h4cc/awesome-elixir) | 13165 | 1192 | Elixir | 9 | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | 2025-10-12T18:06:13Z |
-| 7 | [teslamate](https://github.com/teslamate-org/teslamate) | 9332 | 1050 | Elixir | 51 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | 2026-11-28T16:09:02Z |
-| 8 | [firezone](https://github.com/firezone/firezone) | 9207 | 469 | Elixir | 300 | Blazing-fast remote access | 2026-11-29T18:12:58Z |
-| 9 | [realtime](https://github.com/supabase/realtime) | 7699 | 493 | Elixir | 54 | Broadcast, Presence, and Postgres Changes via WebSockets | 2026-11-27T20:50:31Z |
-| 10 | [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6840 | 1068 | Elixir | 12 | Rich, real-time user experiences with server-rendered HTML | 2026-11-24T14:44:42Z |
+| 1 | [anoma](https://github.com/anoma/anoma) | 33513 | 4113 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15T14:56:43Z |
+| 2 | [analytics](https://github.com/plausible/analytics) | 29978 | 1953 | Elixir | 23 | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | 2026-11-30T19:03:32Z |
+| 3 | [symphony](https://github.com/openai/symphony) | 28229 | 2910 | Elixir | 0 | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | 2026-09-15T22:14:59Z |
+| 4 | [elixir](https://github.com/elixir-lang/elixir) | 26802 | 3634 | Elixir | 14 | Simple from zero to scale | 2026-11-30T18:38:27Z |
+| 5 | [phoenix](https://github.com/phoenixframework/phoenix) | 23272 | 3149 | Elixir | 19 | Peace of mind from prototype to production | 2026-11-30T16:36:55Z |
+| 6 | [awesome-elixir](https://github.com/h4cc/awesome-elixir) | 13163 | 1192 | Elixir | 10 | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | 2025-10-12T18:06:13Z |
+| 7 | [teslamate](https://github.com/teslamate-org/teslamate) | 9339 | 1051 | Elixir | 50 | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | 2026-11-30T17:26:05Z |
+| 8 | [firezone](https://github.com/firezone/firezone) | 9206 | 469 | Elixir | 300 | Blazing-fast remote access | 2026-11-30T19:37:07Z |
+| 9 | [realtime](https://github.com/supabase/realtime) | 7697 | 494 | Elixir | 54 | Broadcast, Presence, and Postgres Changes via WebSockets | 2026-11-30T19:47:16Z |
+| 10 | [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) | 6840 | 1074 | Elixir | 12 | Rich, real-time user experiences with server-rendered HTML | 2026-11-24T14:44:42Z |
 
 
 ## Go
@@ -265,16 +265,16 @@ This is top 10, for more click **[Top 100 Stars in Go](Top100/Go.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [awesome-go](https://github.com/avelino/awesome-go) | 196710 | 13787 | Go | 5 | A curated list of awesome Go frameworks, libraries and software | 2026-11-28T11:51:08Z |
-| 2 | [ollama](https://github.com/ollama/ollama) | 188517 | 19281 | Go | 2711 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 2026-11-29T18:03:39Z |
-| 3 | [go](https://github.com/golang/go) | 139942 | 20083 | Go | 9193 | The Go programming language | 2026-11-27T18:16:26Z |
-| 4 | [kubernetes](https://github.com/kubernetes/kubernetes) | 129360 | 45018 | Go | 1876 | Production-Grade Container Scheduling and Management | 2026-11-27T07:00:48Z |
-| 5 | [caveman](https://github.com/JuliusBrussee/caveman) | 123684 | 7238 | Go | 63 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | 2026-11-29T17:30:53Z |
-| 6 | [TypeScript](https://github.com/microsoft/TypeScript) | 111946 | 14519 | Go | 4990 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | 2026-11-28T15:14:01Z |
-| 7 | [frp](https://github.com/fatedier/frp) | 110863 | 15337 | Go | 39 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | 2026-11-10T09:44:59Z |
-| 8 | [ragflow](https://github.com/infiniflow/ragflow) | 94901 | 11436 | Go | 859 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | 2026-11-27T13:09:01Z |
-| 9 | [syncthing](https://github.com/syncthing/syncthing) | 91024 | 5622 | Go | 389 | Open Source Continuous File Synchronization | 2026-11-29T15:34:39Z |
-| 10 | [hugo](https://github.com/gohugoio/hugo) | 90595 | 8599 | Go | 180 | The world’s fastest framework for building websites. | 2026-11-27T19:21:36Z |
+| 1 | [awesome-go](https://github.com/avelino/awesome-go) | 196906 | 13789 | Go | 6 | A curated list of awesome Go frameworks, libraries and software | 2026-11-30T15:46:20Z |
+| 2 | [ollama](https://github.com/ollama/ollama) | 188636 | 19302 | Go | 2718 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 2026-11-30T20:00:39Z |
+| 3 | [go](https://github.com/golang/go) | 139991 | 20085 | Go | 9203 | The Go programming language | 2026-11-30T19:41:37Z |
+| 4 | [kubernetes](https://github.com/kubernetes/kubernetes) | 129402 | 45038 | Go | 1883 | Production-Grade Container Scheduling and Management | 2026-11-27T07:00:48Z |
+| 5 | [caveman](https://github.com/JuliusBrussee/caveman) | 123942 | 7260 | Go | 64 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | 2026-11-30T06:19:05Z |
+| 6 | [TypeScript](https://github.com/microsoft/TypeScript) | 111949 | 14521 | Go | 4986 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | 2026-11-30T19:57:36Z |
+| 7 | [frp](https://github.com/fatedier/frp) | 110892 | 15342 | Go | 39 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | 2026-11-10T09:44:59Z |
+| 8 | [ragflow](https://github.com/infiniflow/ragflow) | 94957 | 11446 | Go | 862 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | 2026-11-30T13:11:00Z |
+| 9 | [syncthing](https://github.com/syncthing/syncthing) | 91073 | 5628 | Go | 390 | Open Source Continuous File Synchronization | 2026-11-30T03:48:00Z |
+| 10 | [hugo](https://github.com/gohugoio/hugo) | 90605 | 8577 | Go | 179 | The world’s fastest framework for building websites. | 2026-11-30T14:44:19Z |
 
 
 ## Groovy
@@ -283,16 +283,16 @@ This is top 10, for more click **[Top 100 Stars in Groovy](Top100/Groovy.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [gradle](https://github.com/gradle/gradle) | 18958 | 5255 | Groovy | 3261 | Adaptable, fast automation for all | 2026-11-29T16:48:47Z |
+| 1 | [gradle](https://github.com/gradle/gradle) | 18960 | 5256 | Groovy | 3263 | Adaptable, fast automation for all | 2026-11-30T19:59:09Z |
 | 2 | [devops-resources](https://github.com/bregman-arie/devops-resources) | 9745 | 2425 | Groovy | 16 | DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP | 2024-07-12T09:40:46Z |
-| 3 | [rundeck](https://github.com/rundeck/rundeck) | 6388 | 992 | Groovy | 24 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | 2026-11-29T12:06:59Z |
-| 4 | [groovy](https://github.com/apache/groovy) | 5495 | 1917 | Groovy | 0 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | 2026-11-29T16:52:43Z |
+| 3 | [rundeck](https://github.com/rundeck/rundeck) | 6388 | 992 | Groovy | 24 | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | 2026-11-30T18:20:45Z |
+| 4 | [groovy](https://github.com/apache/groovy) | 5496 | 1917 | Groovy | 0 | Apache Groovy: A powerful multi-faceted programming language for the JVM platform | 2026-11-30T11:24:59Z |
 | 5 | [pipeline-examples](https://github.com/jenkinsci/pipeline-examples) | 4280 | 3561 | Groovy | 0 | A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin | 2023-08-31T09:25:29Z |
 | 6 | [gradle-versions-plugin](https://github.com/ben-manes/gradle-versions-plugin) | 4091 | 205 | Groovy | 51 | Gradle plugin to discover dependency updates | 2026-11-21T00:12:09Z |
 | 7 | [gradle_plugin_android_aspectjx](https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx) | 3948 | 570 | Groovy | 151 | A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file. | 2021-09-15T07:40:48Z |
-| 8 | [nextflow](https://github.com/nextflow-io/nextflow) | 3537 | 826 | Groovy | 313 | A workflow language for data-driven computational pipelines | 2026-11-29T04:37:07Z |
+| 8 | [nextflow](https://github.com/nextflow-io/nextflow) | 3537 | 826 | Groovy | 313 | A workflow language for data-driven computational pipelines | 2026-11-30T19:45:48Z |
 | 9 | [fat-aar-android](https://github.com/kezong/fat-aar-android) | 3284 | 702 | Groovy | 157 | A gradle plugin that merge dependencies into the final aar file works with AGP 3.+ | 2024-07-25T12:51:00Z |
-| 10 | [grails-core](https://github.com/apache/grails-core) | 2941 | 977 | Groovy | 833 | Grails - the Web Application Framework | 2026-11-29T18:29:47Z |
+| 10 | [grails-core](https://github.com/apache/grails-core) | 2941 | 977 | Groovy | 839 | Grails - the Web Application Framework | 2026-11-30T18:15:32Z |
 
 
 ## Haskell
@@ -301,16 +301,16 @@ This is top 10, for more click **[Top 100 Stars in Haskell](Top100/Haskell.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [pandoc](https://github.com/jgm/pandoc) | 47128 | 4349 | Haskell | 961 | Universal markup converter | 2026-11-29T19:24:53Z |
-| 2 | [shellcheck](https://github.com/koalaman/shellcheck) | 40406 | 1985 | Haskell | 1025 | ShellCheck, a static analysis tool for shell scripts | 2026-11-29T01:07:33Z |
-| 3 | [postgrest](https://github.com/PostgREST/postgrest) | 27769 | 1238 | Haskell | 336 | REST API for any Postgres database | 2026-11-28T11:15:44Z |
-| 4 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19799 | 1331 | Haskell | 742 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱! | 2026-11-29T14:59:07Z |
-| 5 | [hadolint](https://github.com/hadolint/hadolint) | 12556 | 518 | Haskell | 178 | Dockerfile linter, validate inline bash, written in Haskell | 2026-10-19T12:12:51Z |
+| 1 | [pandoc](https://github.com/jgm/pandoc) | 47148 | 4351 | Haskell | 960 | Universal markup converter | 2026-11-30T07:10:53Z |
+| 2 | [shellcheck](https://github.com/koalaman/shellcheck) | 40409 | 1985 | Haskell | 1024 | ShellCheck, a static analysis tool for shell scripts | 2026-11-30T02:49:19Z |
+| 3 | [postgrest](https://github.com/PostgREST/postgrest) | 27772 | 1239 | Haskell | 336 | REST API for any Postgres database | 2026-11-30T17:22:29Z |
+| 4 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | 19806 | 1334 | Haskell | 745 | SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱! | 2026-11-30T18:23:16Z |
+| 5 | [hadolint](https://github.com/hadolint/hadolint) | 12559 | 517 | Haskell | 178 | Dockerfile linter, validate inline bash, written in Haskell | 2026-10-19T12:12:51Z |
 | 6 | [semantic](https://github.com/github/semantic) | 9041 | 469 | Haskell | 0 | Parsing, analyzing, and comparing source code across many languages | 2025-04-01T16:36:44Z |
-| 7 | [purescript](https://github.com/purescript/purescript) | 8935 | 575 | Haskell | 280 | A strongly-typed language that compiles to JavaScript | 2026-11-15T21:27:54Z |
-| 8 | [compiler](https://github.com/elm/compiler) | 7946 | 690 | Haskell | 285 | Compiler for Elm, a functional language for reliable webapps. | 2026-11-02T18:53:00Z |
-| 9 | [unison](https://github.com/unisonweb/unison) | 6808 | 320 | Haskell | 22 | A friendly programming language from the future | 2026-11-29T17:50:32Z |
-| 10 | [Carp](https://github.com/carp-lang/Carp) | 6117 | 190 | Haskell | 131 | A statically typed lisp, without a GC, for real-time applications. | 2026-11-04T12:50:50Z |
+| 7 | [purescript](https://github.com/purescript/purescript) | 8936 | 575 | Haskell | 280 | A strongly-typed language that compiles to JavaScript | 2026-11-15T21:27:54Z |
+| 8 | [compiler](https://github.com/elm/compiler) | 7947 | 696 | Haskell | 285 | Compiler for Elm, a functional language for reliable webapps. | 2026-11-02T18:53:00Z |
+| 9 | [unison](https://github.com/unisonweb/unison) | 6807 | 320 | Haskell | 22 | A friendly programming language from the future | 2026-11-29T17:50:32Z |
+| 10 | [Carp](https://github.com/carp-lang/Carp) | 6116 | 190 | Haskell | 131 | A statically typed lisp, without a GC, for real-time applications. | 2026-11-04T12:50:50Z |
 
 
 ## HTML
@@ -319,16 +319,16 @@ This is top 10, for more click **[Top 100 Stars in HTML](Top100/HTML.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [computer-science](https://github.com/ossu/computer-science) | 211680 | 26170 | HTML | 18 | 🎓 Path to a free self-taught education in Computer Science! | 2026-11-09T06:27:27Z |
-| 2 | [free-for-dev](https://github.com/ripienaar/free-for-dev) | 144423 | 15619 | HTML | 0 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | 2026-11-29T18:09:42Z |
-| 3 | [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 77990 | 6904 | HTML | 14 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 | 2026-11-29T07:18:30Z |
-| 4 | [cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 76914 | 8038 | HTML | 132 | 计算机自学指南 | 2026-09-17T02:11:53Z |
-| 5 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 75390 | 5168 | HTML | 17 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | 2026-11-26T19:48:58Z |
-| 6 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69505 | 6889 | HTML | 8 | from vibe coding to agentic engineering - practice makes claude perfect | 2026-11-29T06:33:59Z |
-| 7 | [awesome-compose](https://github.com/docker/awesome-compose) | 46792 | 8357 | HTML | 107 | Awesome Docker Compose samples | 2026-11-19T06:56:29Z |
-| 8 | [zju-icicles](https://github.com/QSCTech/zju-icicles) | 41458 | 9574 | HTML | 11 | 浙江大学课程攻略共享计划 | 2026-09-07T08:20:49Z |
-| 9 | [ToolJet](https://github.com/ToolJet/ToolJet) | 41327 | 5524 | HTML | 370 | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀 | 2026-11-29T17:24:44Z |
-| 10 | [Coursera-ML-AndrewNg-Notes](https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes) | 38167 | 11163 | HTML | 55 | 吴恩达老师的机器学习课程个人笔记 | 2026-10-05T08:57:53Z |
+| 1 | [computer-science](https://github.com/ossu/computer-science) | 211711 | 26173 | HTML | 18 | 🎓 Path to a free self-taught education in Computer Science! | 2026-11-09T06:27:27Z |
+| 2 | [free-for-dev](https://github.com/ripienaar/free-for-dev) | 144521 | 15645 | HTML | 0 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | 2026-11-30T16:18:24Z |
+| 3 | [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 78090 | 6916 | HTML | 14 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 | 2026-11-30T10:03:38Z |
+| 4 | [cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 76925 | 8038 | HTML | 132 | 计算机自学指南 | 2026-09-17T02:11:53Z |
+| 5 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 76110 | 5257 | HTML | 18 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | 2026-11-26T19:48:58Z |
+| 6 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69538 | 6891 | HTML | 8 | from vibe coding to agentic engineering - practice makes claude perfect | 2026-11-30T06:34:08Z |
+| 7 | [awesome-compose](https://github.com/docker/awesome-compose) | 46791 | 8359 | HTML | 108 | Awesome Docker Compose samples | 2026-11-30T11:25:12Z |
+| 8 | [zju-icicles](https://github.com/QSCTech/zju-icicles) | 41457 | 9572 | HTML | 11 | 浙江大学课程攻略共享计划 | 2026-09-07T08:20:49Z |
+| 9 | [ToolJet](https://github.com/ToolJet/ToolJet) | 41333 | 5525 | HTML | 371 | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀 | 2026-11-30T18:27:20Z |
+| 10 | [Coursera-ML-AndrewNg-Notes](https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes) | 38170 | 11161 | HTML | 55 | 吴恩达老师的机器学习课程个人笔记 | 2026-10-05T08:57:53Z |
 
 
 ## Java
@@ -337,16 +337,16 @@ This is top 10, for more click **[Top 100 Stars in Java](Top100/Java.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | 101694 | 11583 | Java | 1607 | Ghidra is a software reverse engineering (SRE) framework | 2026-11-27T10:50:53Z |
-| 2 | [java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94911 | 27307 | Java | 117 | Design patterns implemented in Java | 2026-10-08T12:44:21Z |
-| 3 | [mall](https://github.com/macrozheng/mall) | 85089 | 29802 | Java | 11 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。 | 2026-09-15T02:34:44Z |
-| 4 | [spring-boot](https://github.com/spring-projects/spring-boot) | 81897 | 42593 | Java | 450 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | 2026-11-28T16:10:00Z |
-| 5 | [advanced-java](https://github.com/doocs/advanced-java) | 79205 | 19078 | Java | 1 | 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers \| 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识 | 2026-11-14T02:29:01Z |
-| 6 | [elasticsearch](https://github.com/elastic/elasticsearch) | 78823 | 26133 | Java | 5004 | Free and Open Source, Distributed, RESTful Search Engine | 2026-11-29T17:29:02Z |
+| 1 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | 101802 | 11596 | Java | 1608 | Ghidra is a software reverse engineering (SRE) framework | 2026-11-30T11:05:10Z |
+| 2 | [java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94909 | 27307 | Java | 117 | Design patterns implemented in Java | 2026-10-08T12:44:21Z |
+| 3 | [mall](https://github.com/macrozheng/mall) | 85091 | 29805 | Java | 11 | mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。 | 2026-09-15T02:34:44Z |
+| 4 | [spring-boot](https://github.com/spring-projects/spring-boot) | 81920 | 42591 | Java | 451 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | 2026-11-30T13:20:09Z |
+| 5 | [advanced-java](https://github.com/doocs/advanced-java) | 79208 | 19078 | Java | 1 | 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers \| 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识 | 2026-11-14T02:29:01Z |
+| 6 | [elasticsearch](https://github.com/elastic/elasticsearch) | 78862 | 26131 | Java | 5004 | Free and Open Source, Distributed, RESTful Search Engine | 2026-11-30T19:53:41Z |
 | 7 | [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76716 | 13830 | Java | 18 | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com） | 2026-06-12T13:49:06Z |
-| 8 | [Java](https://github.com/TheAlgorithms/Java) | 67358 | 21540 | Java | 6 | All Algorithms implemented in Java | 2026-11-29T18:26:32Z |
-| 9 | [termux-app](https://github.com/termux/termux-app) | 65996 | 8513 | Java | 526 | Termux - a terminal emulator application for Android OS extendible by variety of packages. | 2026-11-05T09:38:22Z |
-| 10 | [interviews](https://github.com/kdn251/interviews) | 65581 | 12905 | Java | 36 | Everything you need to know to get the job. | 2025-05-12T12:56:04Z |
+| 8 | [Java](https://github.com/TheAlgorithms/Java) | 67362 | 21546 | Java | 6 | All Algorithms implemented in Java | 2026-11-30T16:26:32Z |
+| 9 | [termux-app](https://github.com/termux/termux-app) | 66057 | 8531 | Java | 525 | Termux - a terminal emulator application for Android OS extendible by variety of packages. | 2026-11-05T09:38:22Z |
+| 10 | [interviews](https://github.com/kdn251/interviews) | 65582 | 12905 | Java | 36 | Everything you need to know to get the job. | 2025-05-12T12:56:04Z |
 
 
 ## JavaScript
@@ -355,16 +355,16 @@ This is top 10, for more click **[Top 100 Stars in JavaScript](Top100/JavaScript
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [ECC](https://github.com/affaan-m/ECC) | 312903 | 45956 | JavaScript | 111 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | 2026-11-23T04:55:48Z |
-| 2 | [react](https://github.com/react/react) | 252938 | 51898 | JavaScript | 891 | The library for web and native user interfaces. | 2026-11-26T17:11:03Z |
-| 3 | [ponytail](https://github.com/DietrichGebert/ponytail) | 201345 | 11478 | JavaScript | 167 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | 2026-11-22T02:31:58Z |
-| 4 | [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196770 | 30951 | JavaScript | 146 | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | 2026-07-26T02:43:08Z |
-| 5 | [CS-Notes](https://github.com/CyC2018/CS-Notes) | 186613 | 50580 | JavaScript | 119 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | 2026-11-27T19:44:25Z |
-| 6 | [bootstrap](https://github.com/twbs/bootstrap) | 175120 | 78944 | JavaScript | 132 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. | 2026-11-29T01:12:27Z |
-| 7 | [JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159708 | 46086 | JavaScript | 20 | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | 2026-11-27T13:17:09Z |
-| 8 | [javascript](https://github.com/airbnb/javascript) | 148022 | 26472 | JavaScript | 100 | JavaScript Style Guide | 2026-04-16T19:24:09Z |
-| 9 | [next.js](https://github.com/vercel/next.js) | 143840 | 32648 | JavaScript | 1146 | The React Framework | 2026-11-29T19:57:59Z |
-| 10 | [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129640 | 12501 | JavaScript | 0 | Coding articles to level up your development skills | 2026-11-17T00:53:28Z |
+| 1 | [ECC](https://github.com/affaan-m/ECC) | 313541 | 46031 | JavaScript | 112 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | 2026-11-30T04:56:54Z |
+| 2 | [react](https://github.com/react/react) | 252982 | 51897 | JavaScript | 892 | The library for web and native user interfaces. | 2026-11-30T15:40:06Z |
+| 3 | [ponytail](https://github.com/DietrichGebert/ponytail) | 202177 | 11539 | JavaScript | 168 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | 2026-11-22T02:31:58Z |
+| 4 | [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196775 | 30955 | JavaScript | 146 | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings | 2026-07-26T02:43:08Z |
+| 5 | [CS-Notes](https://github.com/CyC2018/CS-Notes) | 186624 | 50576 | JavaScript | 119 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | 2026-11-27T19:44:25Z |
+| 6 | [bootstrap](https://github.com/twbs/bootstrap) | 175125 | 78908 | JavaScript | 136 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. | 2026-11-30T04:20:26Z |
+| 7 | [JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159730 | 46083 | JavaScript | 20 | Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | 2026-11-27T13:17:09Z |
+| 8 | [javascript](https://github.com/airbnb/javascript) | 148024 | 26464 | JavaScript | 100 | JavaScript Style Guide | 2026-04-16T19:24:09Z |
+| 9 | [next.js](https://github.com/vercel/next.js) | 143859 | 32655 | JavaScript | 1146 | The React Framework | 2026-11-30T19:59:00Z |
+| 10 | [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129644 | 12507 | JavaScript | 0 | Coding articles to level up your development skills | 2026-11-17T00:53:28Z |
 
 
 ## Julia
@@ -373,16 +373,16 @@ This is top 10, for more click **[Top 100 Stars in Julia](Top100/Julia.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [julia](https://github.com/JuliaLang/julia) | 49311 | 5966 | Julia | 3294 | The Julia Programming Language | 2026-11-29T13:45:31Z |
-| 2 | [Flux.jl](https://github.com/FluxML/Flux.jl) | 4757 | 630 | Julia | 59 | Relax! Flux is the ML library that doesn't make you tensor | 2026-11-29T06:40:24Z |
-| 3 | [DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3188 | 258 | Julia | 117 | Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components. Ordinary differential equations (ODEs), stochastic differential equations (SDEs), delay differential equations (DDEs), differential-algebraic equations (DAEs), and more in Julia. | 2026-10-17T17:27:14Z |
+| 1 | [julia](https://github.com/JuliaLang/julia) | 49312 | 5966 | Julia | 3299 | The Julia Programming Language | 2026-11-30T19:21:01Z |
+| 2 | [Flux.jl](https://github.com/FluxML/Flux.jl) | 4757 | 630 | Julia | 59 | Relax! Flux is the ML library that doesn't make you tensor | 2026-11-30T09:29:04Z |
+| 3 | [DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) | 3187 | 259 | Julia | 117 | Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components. Ordinary differential equations (ODEs), stochastic differential equations (SDEs), delay differential equations (DDEs), differential-algebraic equations (DAEs), and more in Julia. | 2026-10-17T17:27:14Z |
 | 4 | [IJulia.jl](https://github.com/JuliaLang/IJulia.jl) | 2911 | 426 | Julia | 32 | Julia kernel for Jupyter | 2026-10-09T04:36:43Z |
 | 5 | [computational-thinking](https://github.com/mitmath/computational-thinking) | 2853 | 505 | Julia | 5 | Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia | 2026-08-12T16:03:07Z |
-| 6 | [Makie.jl](https://github.com/MakieOrg/Makie.jl) | 2843 | 401 | Julia | 810 | Interactive data visualizations and plotting in Julia | 2026-11-29T19:03:55Z |
+| 6 | [Makie.jl](https://github.com/MakieOrg/Makie.jl) | 2843 | 401 | Julia | 810 | Interactive data visualizations and plotting in Julia | 2026-11-30T18:43:24Z |
 | 7 | [JuMP.jl](https://github.com/jump-dev/JuMP.jl) | 2493 | 429 | Julia | 8 | Modeling language for Mathematical Optimization (linear, mixed-integer, conic, semidefinite, nonlinear) | 2026-11-26T12:36:30Z |
 | 8 | [Genie.jl](https://github.com/GenieFramework/Genie.jl) | 2426 | 187 | Julia | 114 | 🧞The highly productive Julia web framework | 2026-10-15T08:44:41Z |
 | 9 | [Turing.jl](https://github.com/TuringLang/Turing.jl) | 2263 | 253 | Julia | 16 | Bayesian inference with probabilistic programming. | 2026-11-29T03:31:02Z |
-| 10 | [Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 1964 | 388 | Julia | 791 | Powerful convenience for Julia visualizations and data analysis | 2026-11-27T09:19:34Z |
+| 10 | [Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 1964 | 388 | Julia | 790 | Powerful convenience for Julia visualizations and data analysis | 2026-11-27T09:19:34Z |
 
 
 ## Kotlin
@@ -391,16 +391,16 @@ This is top 10, for more click **[Top 100 Stars in Kotlin](Top100/Kotlin.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [v2rayNG](https://github.com/2dust/v2rayNG) | 66793 | 8792 | Kotlin | 22 | A V2Ray client for Android, support Xray core and v2fly core | 2026-11-28T06:29:20Z |
-| 2 | [Magisk](https://github.com/topjohnwu/Magisk) | 64403 | 19602 | Kotlin | 43 | The Magic Mask for Android | 2026-11-24T06:21:30Z |
-| 3 | [fanqiang](https://github.com/bannedbook/fanqiang) | 58337 | 8869 | Kotlin | 328 | 翻墙-科学上网 | 2026-11-22T01:04:19Z |
-| 4 | [kotlin](https://github.com/JetBrains/kotlin) | 53742 | 6485 | Kotlin | 0 | The Kotlin Programming Language.  | 2026-11-29T18:42:48Z |
-| 5 | [spotube](https://github.com/team-spotube/spotube) | 51039 | 2430 | Kotlin | 415 | 🎧 Open source music streaming app! Available for both desktop & mobile! | 2026-11-26T09:18:59Z |
-| 6 | [legado](https://github.com/gedoor/legado) | 47324 | 5632 | Kotlin | 0 | Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 | 2026-05-27T08:41:54Z |
-| 7 | [okhttp](https://github.com/lysine-dev/okhttp) | 47125 | 9284 | Kotlin | 98 | A meticulous HTTP client for the JVM, Android, and GraalVM. | 2026-11-29T09:57:08Z |
-| 8 | [architecture-samples](https://github.com/android/architecture-samples) | 45919 | 11847 | Kotlin | 154 | A collection of samples to discuss and showcase different architectural tools and patterns for Android apps. | 2026-11-28T01:25:31Z |
-| 9 | [gkd](https://github.com/gkd-kit/gkd) | 45613 | 2168 | Kotlin | 6 | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules | 2026-11-13T07:36:02Z |
-| 10 | [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) | 38185 | 8959 | Kotlin | 1 | A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations. | 2026-10-09T22:20:14Z |
+| 1 | [v2rayNG](https://github.com/2dust/v2rayNG) | 66871 | 8810 | Kotlin | 22 | A V2Ray client for Android, support Xray core and v2fly core | 2026-11-30T07:07:40Z |
+| 2 | [Magisk](https://github.com/topjohnwu/Magisk) | 64435 | 19617 | Kotlin | 44 | The Magic Mask for Android | 2026-11-24T06:21:30Z |
+| 3 | [fanqiang](https://github.com/bannedbook/fanqiang) | 58372 | 8871 | Kotlin | 328 | 翻墙-科学上网 | 2026-11-22T01:04:19Z |
+| 4 | [kotlin](https://github.com/JetBrains/kotlin) | 53740 | 6485 | Kotlin | 0 | The Kotlin Programming Language.  | 2026-11-30T19:50:26Z |
+| 5 | [spotube](https://github.com/team-spotube/spotube) | 51052 | 2434 | Kotlin | 415 | 🎧 Open source music streaming app! Available for both desktop & mobile! | 2026-11-26T09:18:59Z |
+| 6 | [legado](https://github.com/gedoor/legado) | 47324 | 5634 | Kotlin | 0 | Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 | 2026-05-27T08:41:54Z |
+| 7 | [okhttp](https://github.com/lysine-dev/okhttp) | 47126 | 9285 | Kotlin | 98 | A meticulous HTTP client for the JVM, Android, and GraalVM. | 2026-11-30T19:33:51Z |
+| 8 | [architecture-samples](https://github.com/android/architecture-samples) | 45918 | 11847 | Kotlin | 154 | A collection of samples to discuss and showcase different architectural tools and patterns for Android apps. | 2026-11-28T01:25:31Z |
+| 9 | [gkd](https://github.com/gkd-kit/gkd) | 45667 | 2171 | Kotlin | 6 | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules | 2026-11-13T07:36:02Z |
+| 10 | [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) | 38186 | 8960 | Kotlin | 1 | A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations. | 2026-10-09T22:20:14Z |
 
 
 ## Lua
@@ -409,16 +409,16 @@ This is top 10, for more click **[Top 100 Stars in Lua](Top100/Lua.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [kong](https://github.com/Kong/kong) | 44431 | 5254 | Lua | 99 | 🦍 The API and AI Gateway | 2026-11-23T09:13:42Z |
-| 2 | [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 36950 | 2777 | Lua | 571 | None | 2026-11-29T17:49:55Z |
-| 3 | [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31735 | 46137 | Lua | 10 | A launch point for your personal nvim configuration | 2026-10-05T21:48:03Z |
-| 4 | [koreader](https://github.com/koreader/koreader) | 31442 | 2073 | Lua | 1312 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices | 2026-11-29T18:45:49Z |
-| 5 | [NvChad](https://github.com/NvChad/NvChad) | 28568 | 2205 | Lua | 0 | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. | 2026-10-24T22:01:42Z |
-| 6 | [waifu2x](https://github.com/nagadomi/waifu2x) | 28237 | 2649 | Lua | 152 | Image Super-Resolution for Anime-Style Art | 2023-05-04T00:50:48Z |
-| 7 | [LazyVim](https://github.com/LazyVim/LazyVim) | 27942 | 1831 | Lua | 6 | Neovim config for the lazy | 2026-11-08T21:06:12Z |
-| 8 | [lazy.nvim](https://github.com/folke/lazy.nvim) | 21807 | 653 | Lua | 18 | 💤 A modern plugin manager for Neovim | 2026-06-29T18:23:04Z |
-| 9 | [rime-ice](https://github.com/iDvel/rime-ice) | 20435 | 1208 | Lua | 10 | Rime 配置：雾凇拼音 \| 长期维护的简体词库 | 2026-11-11T10:50:25Z |
-| 10 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 19931 | 970 | Lua | 377 | Find, Filter, Preview, Pick. All lua, all the time. | 2026-11-20T16:08:19Z |
+| 1 | [kong](https://github.com/Kong/kong) | 44433 | 5254 | Lua | 98 | 🦍 The API and AI Gateway | 2026-11-23T09:13:42Z |
+| 2 | [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 36996 | 2781 | Lua | 571 | None | 2026-11-29T20:47:52Z |
+| 3 | [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31731 | 46134 | Lua | 9 | A launch point for your personal nvim configuration | 2026-11-29T22:29:05Z |
+| 4 | [koreader](https://github.com/koreader/koreader) | 31465 | 2079 | Lua | 1314 | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices | 2026-11-30T19:51:53Z |
+| 5 | [NvChad](https://github.com/NvChad/NvChad) | 28570 | 2206 | Lua | 0 | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. | 2026-10-24T22:01:42Z |
+| 6 | [waifu2x](https://github.com/nagadomi/waifu2x) | 28238 | 2649 | Lua | 152 | Image Super-Resolution for Anime-Style Art | 2023-05-04T00:50:48Z |
+| 7 | [LazyVim](https://github.com/LazyVim/LazyVim) | 27941 | 1831 | Lua | 6 | Neovim config for the lazy | 2026-11-08T21:06:12Z |
+| 8 | [lazy.nvim](https://github.com/folke/lazy.nvim) | 21817 | 655 | Lua | 19 | 💤 A modern plugin manager for Neovim | 2026-06-29T18:23:04Z |
+| 9 | [rime-ice](https://github.com/iDvel/rime-ice) | 20454 | 1206 | Lua | 10 | Rime 配置：雾凇拼音 \| 长期维护的简体词库 | 2026-11-11T10:50:25Z |
+| 10 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 19938 | 970 | Lua | 377 | Find, Filter, Preview, Pick. All lua, all the time. | 2026-11-20T16:08:19Z |
 
 
 ## MATLAB
@@ -427,11 +427,11 @@ This is top 10, for more click **[Top 100 Stars in MATLAB](Top100/MATLAB.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18610 | 1742 | MATLAB | 0 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." | 2026-11-23T12:36:22Z |
+| 1 | [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | 18620 | 1743 | MATLAB | 0 | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." | 2026-11-23T12:36:22Z |
 | 2 | [deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer) | 9977 | 1362 | MATLAB | 31 | Code and data for paper "Deep Photo Style Transfer": https://arxiv.org/abs/1703.07511  | 2021-08-02T01:07:44Z |
-| 3 | [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) | 7809 | 1909 | MATLAB | 343 | OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation. | 2024-06-01T00:44:07Z |
+| 3 | [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) | 7808 | 1909 | MATLAB | 343 | OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation. | 2024-06-01T00:44:07Z |
 | 4 | [PRMLT](https://github.com/PRML/PRMLT) | 6204 | 2118 | MATLAB | 0 | Matlab code of machine learning algorithms in book PRML | 2020-03-04T13:50:30Z |
-| 5 | [Math_Model](https://github.com/personqianduixue/Math_Model) | 5400 | 788 | MATLAB | 2 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学建模书籍、常用matlab算法、国赛评阅要点、软件模型算法汇总、智能算法、优化算法、现代的算法 | 2023-12-01T04:43:53Z |
+| 5 | [Math_Model](https://github.com/personqianduixue/Math_Model) | 5403 | 788 | MATLAB | 2 | 数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学建模书籍、常用matlab算法、国赛评阅要点、软件模型算法汇总、智能算法、优化算法、现代的算法 | 2023-12-01T04:43:53Z |
 | 6 | [vrn](https://github.com/AaronJackson/vrn) | 4521 | 738 | MATLAB | 6 | :man:  Code for "Large Pose 3D Face Reconstruction from a Single Image via Direct Volumetric CNN Regression" | 2022-07-26T00:06:01Z |
 | 7 | [DeepLearnToolbox](https://github.com/rasmusbergpalm/DeepLearnToolbox) | 3869 | 2250 | MATLAB | 70 | Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, Convolutional Autoencoders and vanilla Neural Nets. Each method has examples to get you started. | 2018-10-13T18:08:01Z |
 | 8 | [Stanford-CS-229](https://github.com/cycleuser/Stanford-CS-229) | 3465 | 848 | MATLAB | 5 | A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译 | 2022-03-01T05:11:19Z |
@@ -445,15 +445,15 @@ This is top 10, for more click **[Top 100 Stars in Objective\-C](Top100/Objectiv
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [AFNetworking](https://github.com/AFNetworking/AFNetworking) | 33313 | 10582 | Objective-C | 0 | A delightful networking framework for iOS, macOS, watchOS, and tvOS. | 2023-01-17T19:30:05Z |
-| 2 | [SDWebImage](https://github.com/SDWebImage/SDWebImage) | 25610 | 5947 | Objective-C | 128 | Asynchronous image downloader with cache support as a UIImageView category | 2026-04-15T03:36:16Z |
-| 3 | [TrollStore](https://github.com/opa334/TrollStore) | 22766 | 1733 | Objective-C | 50 | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple | 2026-04-01T09:43:17Z |
-| 4 | [WeChatExtension-ForMac](https://github.com/MustangYM/WeChatExtension-ForMac) | 22493 | 3521 | Objective-C | 906 | A plugin for Mac WeChat | 2025-02-13T21:53:57Z |
-| 5 | [GPUImage](https://github.com/BradLarson/GPUImage) | 20275 | 4541 | Objective-C | 914 | An open source iOS framework for GPU-based image and video processing | 2024-02-16T22:29:30Z |
+| 1 | [AFNetworking](https://github.com/AFNetworking/AFNetworking) | 33312 | 10582 | Objective-C | 0 | A delightful networking framework for iOS, macOS, watchOS, and tvOS. | 2023-01-17T19:30:05Z |
+| 2 | [SDWebImage](https://github.com/SDWebImage/SDWebImage) | 25611 | 5947 | Objective-C | 128 | Asynchronous image downloader with cache support as a UIImageView category | 2026-04-15T03:36:16Z |
+| 3 | [TrollStore](https://github.com/opa334/TrollStore) | 22775 | 1735 | Objective-C | 50 | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple | 2026-04-01T09:43:17Z |
+| 4 | [WeChatExtension-ForMac](https://github.com/MustangYM/WeChatExtension-ForMac) | 22491 | 3521 | Objective-C | 906 | A plugin for Mac WeChat | 2025-02-13T21:53:57Z |
+| 5 | [GPUImage](https://github.com/BradLarson/GPUImage) | 20274 | 4540 | Objective-C | 914 | An open source iOS framework for GPU-based image and video processing | 2024-02-16T22:29:30Z |
 | 6 | [Masonry](https://github.com/SnapKit/Masonry) | 18109 | 3138 | Objective-C | 128 | Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable and expressive syntax. Supports iOS and OSX Auto Layout | 2023-04-13T18:23:56Z |
-| 7 | [nxnative](https://github.com/seedds/nxnative) | 16994 | 3138 | Objective-C | 326 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal) | 2026-11-29T18:36:15Z |
-| 8 | [realm-swift](https://github.com/realm/realm-swift) | 16604 | 2232 | Objective-C | 477 | Realm is a mobile database: a replacement for Core Data & SQLite | 2026-09-27T01:17:57Z |
-| 9 | [hammerspoon](https://github.com/Hammerspoon/hammerspoon) | 16502 | 742 | Objective-C | 673 | Staggeringly powerful macOS desktop automation with Lua | 2026-11-22T21:43:13Z |
+| 7 | [nxnative](https://github.com/seedds/nxnative) | 17057 | 3146 | Objective-C | 322 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal) | 2026-11-30T17:11:48Z |
+| 8 | [realm-swift](https://github.com/realm/realm-swift) | 16605 | 2232 | Objective-C | 477 | Realm is a mobile database: a replacement for Core Data & SQLite | 2026-09-27T01:17:57Z |
+| 9 | [hammerspoon](https://github.com/Hammerspoon/hammerspoon) | 16509 | 742 | Objective-C | 673 | Staggeringly powerful macOS desktop automation with Lua | 2026-11-22T21:43:13Z |
 | 10 | [MBProgressHUD](https://github.com/jdg/MBProgressHUD) | 15887 | 3552 | Objective-C | 81 | MBProgressHUD + Customizations | 2024-08-14T01:48:59Z |
 
 
@@ -463,16 +463,16 @@ This is top 10, for more click **[Top 100 Stars in Perl](Top100/Perl.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [cloc](https://github.com/AlDanial/cloc) | 23698 | 1125 | Perl | 26 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | 2026-11-28T21:01:00Z |
-| 2 | [FlameGraph](https://github.com/brendangregg/FlameGraph) | 19861 | 2108 | Perl | 121 | Stack trace visualizer | 2024-10-20T21:48:45Z |
+| 1 | [cloc](https://github.com/AlDanial/cloc) | 23700 | 1125 | Perl | 28 | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | 2026-11-28T21:01:00Z |
+| 2 | [FlameGraph](https://github.com/brendangregg/FlameGraph) | 19860 | 2107 | Perl | 121 | Stack trace visualizer | 2024-10-20T21:48:45Z |
 | 3 | [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) | 18130 | 354 | Perl | 2 | Make your diffs human readable for improved code quality and faster defect detection. :tada: | 2026-11-20T19:26:31Z |
-| 4 | [nikto](https://github.com/sullo/nikto) | 10893 | 1487 | Perl | 0 | Nikto web server scanner | 2026-11-15T21:28:14Z |
+| 4 | [nikto](https://github.com/sullo/nikto) | 10895 | 1488 | Perl | 0 | Nikto web server scanner | 2026-11-15T21:28:14Z |
 | 5 | [MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) | 9476 | 1281 | Perl | 31 | MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability. | 2026-11-24T20:14:48Z |
 | 6 | [gitolite](https://github.com/sitaramc/gitolite) | 8599 | 1000 | Perl | 0 | Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features. | 2026-09-29T13:27:17Z |
-| 7 | [book](https://github.com/astrid-runtime/book) | 7448 | 32 | Perl | 0 | The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model. | 2026-11-16T11:18:17Z |
-| 8 | [exiftool](https://github.com/exiftool/exiftool) | 5332 | 508 | Perl | 20 | ExifTool meta information reader/writer | 2026-11-16T15:33:33Z |
-| 9 | [git-it-electron](https://github.com/jlord/git-it-electron) | 4884 | 1211 | Perl | 93 | :computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub | 2024-04-10T10:28:06Z |
-| 10 | [Expose](https://github.com/Jack000/Expose) | 4424 | 257 | Perl | 19 | A simple static site generator for photoessays | 2022-03-16T05:58:08Z |
+| 7 | [book](https://github.com/astrid-runtime/book) | 7447 | 32 | Perl | 0 | The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model. | 2026-11-16T11:18:17Z |
+| 8 | [exiftool](https://github.com/exiftool/exiftool) | 5337 | 508 | Perl | 19 | ExifTool meta information reader/writer | 2026-11-16T15:33:33Z |
+| 9 | [git-it-electron](https://github.com/jlord/git-it-electron) | 4883 | 1211 | Perl | 93 | :computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub | 2024-04-10T10:28:06Z |
+| 10 | [Expose](https://github.com/Jack000/Expose) | 4424 | 256 | Perl | 19 | A simple static site generator for photoessays | 2022-03-16T05:58:08Z |
 
 
 ## PHP
@@ -481,16 +481,16 @@ This is top 10, for more click **[Top 100 Stars in PHP](Top100/PHP.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [SecLists](https://github.com/danielmiessler/SecLists) | 75036 | 25198 | PHP | 9 | SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more. | 2026-11-29T11:09:37Z |
-| 2 | [coolify](https://github.com/coollabsio/coolify) | 67274 | 6134 | PHP | 30 | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. | 2026-11-29T18:47:16Z |
-| 3 | [server](https://github.com/nextcloud/server) | 37682 | 5400 | PHP | 2840 | ☁️ Nextcloud server, a safe home for all your data | 2026-11-29T19:26:32Z |
-| 4 | [framework](https://github.com/laravel/framework) | 35244 | 12211 | PHP | 68 | Laravel is a web application framework with expressive, elegant syntax. | 2026-11-29T19:54:50Z |
-| 5 | [filament](https://github.com/filamentphp/filament) | 32606 | 4262 | PHP | 7 | An open-source framework for building polished, maintainable business software with Laravel. | 2026-11-29T19:28:07Z |
-| 6 | [symfony](https://github.com/symfony/symfony) | 31489 | 9965 | PHP | 168 | The Symfony PHP framework | 2026-11-29T19:47:10Z |
+| 1 | [SecLists](https://github.com/danielmiessler/SecLists) | 75054 | 25199 | PHP | 9 | SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more. | 2026-11-30T11:11:27Z |
+| 2 | [coolify](https://github.com/coollabsio/coolify) | 67357 | 6146 | PHP | 29 | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. | 2026-11-30T19:04:30Z |
+| 3 | [server](https://github.com/nextcloud/server) | 37687 | 5401 | PHP | 2654 | ☁️ Nextcloud server, a safe home for all your data | 2026-11-30T19:56:11Z |
+| 4 | [framework](https://github.com/laravel/framework) | 35272 | 12246 | PHP | 67 | Laravel is a web application framework with expressive, elegant syntax. | 2026-11-30T12:21:37Z |
+| 5 | [filament](https://github.com/filamentphp/filament) | 32612 | 4264 | PHP | 7 | An open-source framework for building polished, maintainable business software with Laravel. | 2026-11-30T15:48:26Z |
+| 6 | [symfony](https://github.com/symfony/symfony) | 31495 | 9966 | PHP | 167 | The Symfony PHP framework | 2026-11-30T17:32:28Z |
 | 7 | [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload) | 30676 | 7679 | PHP | 49 | File Upload widget with multiple file selection, drag&drop support, progress bar, validation and preview images, audio and video for jQuery. Supports cross-domain, chunked and resumable file uploads. Works with any server-side platform (Google App Engine, PHP, Python, Ruby on Rails, Java, etc.) that supports standard HTML form file uploads. | 2026-04-08T09:52:14Z |
-| 8 | [composer](https://github.com/composer/composer) | 29601 | 4875 | PHP | 126 | Dependency Manager for PHP | 2026-11-26T11:24:26Z |
-| 9 | [bagisto](https://github.com/bagisto/bagisto) | 28433 | 3399 | PHP | 22 | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs | 2026-11-25T11:23:38Z |
-| 10 | [Faker](https://github.com/fzaninotto/Faker) | 26604 | 3556 | PHP | 76 | Faker is a PHP library that generates fake data for you | 2024-03-20T13:44:54Z |
+| 8 | [composer](https://github.com/composer/composer) | 29600 | 4875 | PHP | 128 | Dependency Manager for PHP | 2026-11-30T14:17:31Z |
+| 9 | [bagisto](https://github.com/bagisto/bagisto) | 28438 | 3401 | PHP | 22 | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs | 2026-11-25T11:23:38Z |
+| 10 | [Faker](https://github.com/fzaninotto/Faker) | 26604 | 3555 | PHP | 76 | Faker is a PHP library that generates fake data for you | 2024-03-20T13:44:54Z |
 
 
 ## PowerShell
@@ -499,16 +499,16 @@ This is top 10, for more click **[Top 100 Stars in PowerShell](Top100/PowerShell
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [winutil](https://github.com/ChrisTitusTech/winutil) | 66904 | 3932 | PowerShell | 40 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates | 2026-11-23T08:43:17Z |
-| 2 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | 63981 | 2861 | PowerShell | 29 | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11. | 2026-11-15T16:27:00Z |
-| 3 | [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45446 | 6813 | PowerShell | 40 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 | 2026-11-14T13:59:55Z |
-| 4 | [cmder](https://github.com/cmderdev/cmder) | 27013 | 2073 | PowerShell | 61 | Lovely console emulator package for Windows | 2026-11-24T13:40:36Z |
+| 1 | [winutil](https://github.com/ChrisTitusTech/winutil) | 66950 | 3936 | PowerShell | 41 | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates | 2026-11-30T15:31:02Z |
+| 2 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | 64051 | 2864 | PowerShell | 29 | A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11. | 2026-11-15T16:27:00Z |
+| 3 | [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45504 | 6823 | PowerShell | 40 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 | 2026-11-14T13:59:55Z |
+| 4 | [cmder](https://github.com/cmderdev/cmder) | 27014 | 2073 | PowerShell | 61 | Lovely console emulator package for Windows | 2026-11-30T15:52:58Z |
 | 5 | [Scoop](https://github.com/ScoopInstaller/Scoop) | 24849 | 1548 | PowerShell | 413 | A command-line installer for Windows. | 2026-11-27T02:02:13Z |
-| 6 | [SpotX](https://github.com/SpotX-Official/SpotX) | 23561 | 1169 | PowerShell | 2 | SpotX patcher used for patching the desktop version of Spotify | 2026-11-28T01:54:46Z |
-| 7 | [Atlas](https://github.com/Atlas-OS/Atlas) | 22336 | 787 | PowerShell | 18 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. | 2026-11-28T16:53:14Z |
-| 8 | [core](https://github.com/dotnet/core) | 22074 | 4923 | PowerShell | 350 | .NET news, announcements, release notes, and more! | 2026-11-26T12:26:08Z |
-| 9 | [Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | 18791 | 2049 | PowerShell | 283 | Script to remove Windows 10 bloatware. | 2023-03-10T04:15:01Z |
-| 10 | [Office-Tool](https://github.com/YerongAI/Office-Tool) | 14835 | 1103 | PowerShell | 1 | Office Tool Plus localization projects. | 2026-11-29T13:13:41Z |
+| 6 | [SpotX](https://github.com/SpotX-Official/SpotX) | 23575 | 1171 | PowerShell | 2 | SpotX patcher used for patching the desktop version of Spotify | 2026-11-28T01:54:46Z |
+| 7 | [Atlas](https://github.com/Atlas-OS/Atlas) | 22359 | 790 | PowerShell | 18 | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. | 2026-11-28T16:53:14Z |
+| 8 | [core](https://github.com/dotnet/core) | 22075 | 4923 | PowerShell | 352 | .NET news, announcements, release notes, and more! | 2026-11-26T12:26:08Z |
+| 9 | [Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) | 18792 | 2049 | PowerShell | 283 | Script to remove Windows 10 bloatware. | 2023-03-10T04:15:01Z |
+| 10 | [Office-Tool](https://github.com/YerongAI/Office-Tool) | 14845 | 1103 | PowerShell | 1 | Office Tool Plus localization projects. | 2026-11-30T01:24:02Z |
 
 
 ## Python
@@ -517,16 +517,16 @@ This is top 10, for more click **[Top 100 Stars in Python](Top100/Python.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [public-apis](https://github.com/public-apis/public-apis) | 502080 | 56575 | Python | 79 | A collective list of free APIs | 2026-11-29T16:12:05Z |
-| 2 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402467 | 67296 | Python | 38 | :books: Freely available programming books | 2026-11-27T01:01:33Z |
-| 3 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379729 | 59431 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
-| 4 | [awesome-python](https://github.com/vinta/awesome-python) | 337959 | 29165 | Python | 0 | The definitive list that answers "I want to do X in Python, which tool should I use?" | 2026-11-28T23:04:26Z |
-| 5 | [project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290687 | 36889 | Python | 155 | Curated list of project-based tutorials | 2026-11-23T06:41:02Z |
-| 6 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | 266988 | 60670 | Python | 20017 | The agent that grows with you | 2026-11-29T19:58:31Z |
-| 7 | [Python](https://github.com/TheAlgorithms/Python) | 226543 | 51366 | Python | 13 | All Algorithms implemented in Python | 2026-11-13T04:28:36Z |
-| 8 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 211616 | 18766 | Python | 2094 | A feature-rich command-line audio/video downloader | 2026-11-24T18:07:09Z |
-| 9 | [skills](https://github.com/anthropics/skills) | 202268 | 23662 | Python | 477 | Public repository for Agent Skills | 2026-11-16T14:22:50Z |
-| 10 | [markitdown](https://github.com/microsoft/markitdown) | 198982 | 15122 | Python | 326 | Python tool for converting files and office documents to Markdown. | 2026-11-07T00:14:01Z |
+| 1 | [public-apis](https://github.com/public-apis/public-apis) | 502252 | 56612 | Python | 78 | A collective list of free APIs | 2026-11-30T03:49:51Z |
+| 2 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402530 | 67312 | Python | 39 | :books: Freely available programming books | 2026-11-30T19:27:03Z |
+| 3 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | 379857 | 59434 | Python | 291 | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | 2026-09-15T01:10:09Z |
+| 4 | [awesome-python](https://github.com/vinta/awesome-python) | 338169 | 29165 | Python | 0 | The definitive list that answers "I want to do X in Python, which tool should I use?" | 2026-11-28T23:04:26Z |
+| 5 | [project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290757 | 36890 | Python | 154 | Curated list of project-based tutorials | 2026-11-30T06:42:34Z |
+| 6 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | 267244 | 60777 | Python | 20078 | The agent that grows with you | 2026-11-30T20:00:54Z |
+| 7 | [Python](https://github.com/TheAlgorithms/Python) | 226567 | 51370 | Python | 13 | All Algorithms implemented in Python | 2026-11-13T04:28:36Z |
+| 8 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 211868 | 18793 | Python | 2094 | A feature-rich command-line audio/video downloader | 2026-11-24T18:07:09Z |
+| 9 | [skills](https://github.com/anthropics/skills) | 202737 | 23735 | Python | 478 | Public repository for Agent Skills | 2026-11-16T14:22:50Z |
+| 10 | [markitdown](https://github.com/microsoft/markitdown) | 199132 | 15132 | Python | 327 | Python tool for converting files and office documents to Markdown. | 2026-11-07T00:14:01Z |
 
 
 ## R
@@ -535,16 +535,16 @@ This is top 10, for more click **[Top 100 Stars in R](Top100/R.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7224 | 294 | R | 3 | Friends don't let friends make certain types of data visualization - What are they and why are they bad.  | 2025-09-03T15:32:50Z |
-| 2 | [ggplot2](https://github.com/tidyverse/ggplot2) | 7030 | 2129 | R | 81 | An implementation of the Grammar of Graphics in R | 2026-11-16T10:13:04Z |
-| 3 | [awesome-R](https://github.com/qinwf/awesome-R) | 6546 | 1509 | R | 6 | A curated list of awesome R packages, frameworks and software. | 2025-09-18T16:46:19Z |
-| 4 | [shiny](https://github.com/rstudio/shiny) | 5707 | 1893 | R | 799 | Easy interactive web applications with R | 2026-11-25T23:18:02Z |
-| 5 | [r4ds](https://github.com/hadley/r4ds) | 5213 | 4450 | R | 23 | R for data science: a book | 2026-10-23T22:26:12Z |
+| 1 | [FriendsDontLetFriends](https://github.com/cxli233/FriendsDontLetFriends) | 7225 | 294 | R | 3 | Friends don't let friends make certain types of data visualization - What are they and why are they bad.  | 2025-09-03T15:32:50Z |
+| 2 | [ggplot2](https://github.com/tidyverse/ggplot2) | 7031 | 2129 | R | 81 | An implementation of the Grammar of Graphics in R | 2026-11-16T10:13:04Z |
+| 3 | [awesome-R](https://github.com/qinwf/awesome-R) | 6547 | 1509 | R | 6 | A curated list of awesome R packages, frameworks and software. | 2025-09-18T16:46:19Z |
+| 4 | [shiny](https://github.com/rstudio/shiny) | 5707 | 1892 | R | 800 | Easy interactive web applications with R | 2026-11-30T17:06:33Z |
+| 5 | [r4ds](https://github.com/hadley/r4ds) | 5213 | 4449 | R | 23 | R for data science: a book | 2026-10-23T22:26:12Z |
 | 6 | [dplyr](https://github.com/tidyverse/dplyr) | 5089 | 2109 | R | 88 | dplyr: A grammar of data manipulation | 2026-11-02T15:18:37Z |
 | 7 | [swirl_courses](https://github.com/swirldev/swirl_courses) | 4624 | 7187 | R | 146 | :mortar_board: A collection of interactive courses for the swirl R package. | 2024-01-10T17:38:19Z |
-| 8 | [awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) | 4161 | 642 | R | 13 | A curated list of awesome network analysis resources. | 2026-08-20T13:22:11Z |
+| 8 | [awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) | 4161 | 643 | R | 13 | A curated list of awesome network analysis resources. | 2026-08-20T13:22:11Z |
 | 9 | [stat_rethinking_2022](https://github.com/rmcelreath/stat_rethinking_2022) | 4104 | 432 | R | 11 | Statistical Rethinking course winter 2022 | 2022-03-15T15:07:26Z |
-| 10 | [data.table](https://github.com/Rdatatable/data.table) | 3929 | 1062 | R | 838 | R's data.table package extends data.frame: | 2026-11-29T19:52:19Z |
+| 10 | [data.table](https://github.com/Rdatatable/data.table) | 3929 | 1062 | R | 837 | R's data.table package extends data.frame: | 2026-11-29T21:02:57Z |
 
 
 ## Ruby
@@ -553,16 +553,16 @@ This is top 10, for more click **[Top 100 Stars in Ruby](Top100/Ruby.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [rails](https://github.com/rails/rails) | 59099 | 22956 | Ruby | 483 | Ruby on Rails | 2026-11-29T09:12:34Z |
-| 2 | [maybe](https://github.com/maybe-finance/maybe) | 54178 | 5657 | Ruby | 0 | The personal finance app for everyone | 2025-07-24T22:20:44Z |
-| 3 | [jekyll](https://github.com/jekyll/jekyll) | 51801 | 10301 | Ruby | 132 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby | 2026-10-13T18:44:40Z |
-| 4 | [huginn](https://github.com/huginn/huginn) | 50668 | 4366 | Ruby | 603 | Create agents that monitor and act on your behalf.  Your agents are standing by! | 2026-11-29T19:30:03Z |
-| 5 | [mastodon](https://github.com/mastodon/mastodon) | 50593 | 7550 | Ruby | 4411 | Your self-hosted, globally interconnected microblogging community | 2026-11-29T19:15:26Z |
-| 6 | [brew](https://github.com/Homebrew/brew) | 50479 | 11459 | Ruby | 0 | 🍺 The Package Manager for Everywhere | 2026-11-29T19:36:35Z |
-| 7 | [discourse](https://github.com/discourse/discourse) | 48139 | 9058 | Ruby | 0 | A platform for community discussion. Free, open, simple. | 2026-11-29T19:33:36Z |
-| 8 | [fastlane](https://github.com/fastlane/fastlane) | 42539 | 6063 | Ruby | 509 | 🚀 The easiest way to automate building and releasing your iOS and Android apps | 2026-11-29T19:58:42Z |
-| 9 | [chatwoot](https://github.com/chatwoot/chatwoot) | 40780 | 9941 | Ruby | 1074 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 | 2026-11-28T13:18:39Z |
-| 10 | [metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39709 | 15060 | Ruby | 480 | Metasploit Framework | 2026-11-27T18:00:03Z |
+| 1 | [rails](https://github.com/rails/rails) | 59121 | 22958 | Ruby | 482 | Ruby on Rails | 2026-11-30T19:00:22Z |
+| 2 | [maybe](https://github.com/maybe-finance/maybe) | 54175 | 5658 | Ruby | 0 | The personal finance app for everyone | 2025-07-24T22:20:44Z |
+| 3 | [jekyll](https://github.com/jekyll/jekyll) | 51804 | 10302 | Ruby | 132 | :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby | 2026-10-13T18:44:40Z |
+| 4 | [huginn](https://github.com/huginn/huginn) | 50675 | 4369 | Ruby | 604 | Create agents that monitor and act on your behalf.  Your agents are standing by! | 2026-11-30T17:52:54Z |
+| 5 | [mastodon](https://github.com/mastodon/mastodon) | 50607 | 7549 | Ruby | 4400 | Your self-hosted, globally interconnected microblogging community | 2026-11-30T17:15:19Z |
+| 6 | [brew](https://github.com/Homebrew/brew) | 50487 | 11458 | Ruby | 0 | 🍺 The Package Manager for Everywhere | 2026-11-30T19:39:11Z |
+| 7 | [discourse](https://github.com/discourse/discourse) | 48140 | 9058 | Ruby | 0 | A platform for community discussion. Free, open, simple. | 2026-11-30T19:58:54Z |
+| 8 | [fastlane](https://github.com/fastlane/fastlane) | 42541 | 6063 | Ruby | 507 | 🚀 The easiest way to automate building and releasing your iOS and Android apps | 2026-11-30T18:37:00Z |
+| 9 | [chatwoot](https://github.com/chatwoot/chatwoot) | 40834 | 9952 | Ruby | 1076 | Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 | 2026-11-30T17:18:31Z |
+| 10 | [metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39716 | 15063 | Ruby | 477 | Metasploit Framework | 2026-11-30T19:55:11Z |
 
 
 ## Rust
@@ -571,16 +571,16 @@ This is top 10, for more click **[Top 100 Stars in Rust](Top100/Rust.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [claw-code](https://github.com/ultraworkers/claw-code) | 194700 | 107013 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-29T03:13:11Z |
-| 2 | [cc-switch](https://github.com/farion1231/cc-switch) | 157975 | 10318 | Rust | 465 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | 2026-11-29T16:44:09Z |
-| 3 | [codex](https://github.com/openai/codex) | 136780 | 21675 | Rust | 28758 | Lightweight coding agent that runs in your terminal | 2026-11-29T17:52:59Z |
-| 4 | [rustdesk](https://github.com/rustdesk/rustdesk) | 132066 | 21408 | Rust | 137 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | 2026-11-29T14:41:37Z |
-| 5 | [rust](https://github.com/rust-lang/rust) | 122587 | 16587 | Rust | 11165 | Empowering everyone to build reliable and efficient software. | 2026-11-29T18:37:59Z |
-| 6 | [impeccable](https://github.com/pbakaus/impeccable) | 118921 | 7124 | Rust | 63 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | 2026-11-29T01:13:39Z |
-| 7 | [tauri](https://github.com/tauri-apps/tauri) | 113277 | 4244 | Rust | 1307 | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | 2026-11-28T16:11:42Z |
-| 8 | [deno](https://github.com/denoland/deno) | 109042 | 6663 | Rust | 1365 | A modern runtime for JavaScript and TypeScript. | 2026-11-29T12:41:02Z |
-| 9 | [RuView](https://github.com/ruvnet/RuView) | 105509 | 13696 | Rust | 81 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | 2026-11-29T18:11:21Z |
-| 10 | [bun](https://github.com/oven-sh/bun) | 97076 | 5230 | Rust | 2870 | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | 2026-11-29T19:36:20Z |
+| 1 | [claw-code](https://github.com/ultraworkers/claw-code) | 194689 | 106992 | Rust | 3 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. | 2026-11-29T03:13:11Z |
+| 2 | [cc-switch](https://github.com/farion1231/cc-switch) | 158220 | 10342 | Rust | 456 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | 2026-11-30T15:51:54Z |
+| 3 | [codex](https://github.com/openai/codex) | 136893 | 21688 | Rust | 28860 | Lightweight coding agent that runs in your terminal | 2026-11-30T19:57:36Z |
+| 4 | [rustdesk](https://github.com/rustdesk/rustdesk) | 132236 | 21447 | Rust | 138 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | 2026-11-30T10:40:56Z |
+| 5 | [rust](https://github.com/rust-lang/rust) | 122658 | 16601 | Rust | 11172 | Empowering everyone to build reliable and efficient software. | 2026-11-30T19:34:51Z |
+| 6 | [impeccable](https://github.com/pbakaus/impeccable) | 119481 | 7165 | Rust | 70 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | 2026-11-30T19:52:09Z |
+| 7 | [tauri](https://github.com/tauri-apps/tauri) | 113328 | 4250 | Rust | 1307 | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | 2026-11-30T13:49:12Z |
+| 8 | [deno](https://github.com/denoland/deno) | 109058 | 6663 | Rust | 1366 | A modern runtime for JavaScript and TypeScript. | 2026-11-30T15:42:42Z |
+| 9 | [RuView](https://github.com/ruvnet/RuView) | 105626 | 13752 | Rust | 81 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | 2026-11-30T18:13:13Z |
+| 10 | [bun](https://github.com/oven-sh/bun) | 97105 | 5230 | Rust | 2796 | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | 2026-11-30T20:00:50Z |
 
 
 ## Scala
@@ -589,16 +589,16 @@ This is top 10, for more click **[Top 100 Stars in Scala](Top100/Scala.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [the-algorithm](https://github.com/twitter/the-algorithm) | 74126 | 13228 | Scala | 336 | Source code for the X Recommendation Algorithm | 2025-09-08T18:40:54Z |
-| 2 | [spark](https://github.com/apache/spark) | 44677 | 29542 | Scala | 32 | Apache Spark - A unified analytics engine for large-scale data processing | 2026-11-29T17:34:44Z |
-| 3 | [lila](https://github.com/lichess-org/lila) | 19042 | 2822 | Scala | 1264 | ♞ lichess.org: the forever free, adless and open source chess server ♞ | 2026-11-29T12:47:09Z |
-| 4 | [prisma1](https://github.com/prisma/prisma1) | 16363 | 834 | Scala | 2 | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated] | 2022-09-01T18:57:41Z |
-| 5 | [scala](https://github.com/scala/scala) | 14540 | 3187 | Scala | 0 | Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3 | 2026-11-27T15:27:38Z |
-| 6 | [akka-core](https://github.com/akka/akka-core) | 13296 | 3526 | Scala | 871 | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | 2026-11-27T15:18:48Z |
-| 7 | [playframework](https://github.com/playframework/playframework) | 12625 | 4011 | Scala | 404 | The Community Maintained High Velocity Web Framework For Java and Scala. | 2026-11-28T15:08:05Z |
-| 8 | [predictionio](https://github.com/apache/predictionio) | 12521 | 1890 | Scala | 0 | PredictionIO, a machine learning server for developers and ML engineers. | 2021-01-09T10:30:58Z |
-| 9 | [bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) | 12222 | 584 | Scala | 264 | Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala | 2025-01-19T18:52:14Z |
-| 10 | [CMAK](https://github.com/yahoo/CMAK) | 11910 | 2463 | Scala | 498 | CMAK is a tool for managing Apache Kafka clusters | 2023-08-02T19:26:23Z |
+| 1 | [the-algorithm](https://github.com/twitter/the-algorithm) | 74125 | 13228 | Scala | 336 | Source code for the X Recommendation Algorithm | 2025-09-08T18:40:54Z |
+| 2 | [spark](https://github.com/apache/spark) | 44685 | 29546 | Scala | 32 | Apache Spark - A unified analytics engine for large-scale data processing | 2026-11-30T19:37:30Z |
+| 3 | [lila](https://github.com/lichess-org/lila) | 19050 | 2825 | Scala | 1260 | ♞ lichess.org: the forever free, adless and open source chess server ♞ | 2026-11-30T20:04:03Z |
+| 4 | [prisma1](https://github.com/prisma/prisma1) | 16362 | 835 | Scala | 2 | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated] | 2022-09-01T18:57:41Z |
+| 5 | [scala](https://github.com/scala/scala) | 14543 | 3187 | Scala | 0 | Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3 | 2026-11-30T00:03:48Z |
+| 6 | [akka-core](https://github.com/akka/akka-core) | 13295 | 3526 | Scala | 871 | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | 2026-11-30T16:11:30Z |
+| 7 | [playframework](https://github.com/playframework/playframework) | 12625 | 4011 | Scala | 404 | The Community Maintained High Velocity Web Framework For Java and Scala. | 2026-11-30T15:22:25Z |
+| 8 | [predictionio](https://github.com/apache/predictionio) | 12522 | 1890 | Scala | 0 | PredictionIO, a machine learning server for developers and ML engineers. | 2021-01-09T10:30:58Z |
+| 9 | [bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) | 12223 | 584 | Scala | 264 | Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala | 2025-01-19T18:52:14Z |
+| 10 | [CMAK](https://github.com/yahoo/CMAK) | 11909 | 2463 | Scala | 498 | CMAK is a tool for managing Apache Kafka clusters | 2023-08-02T19:26:23Z |
 
 
 ## Shell
@@ -607,16 +607,16 @@ This is top 10, for more click **[Top 100 Stars in Shell](Top100/Shell.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [skills](https://github.com/mattpocock/skills) | 335450 | 28245 | Shell | 226 | Skills for Real Engineers. Straight from my .agents directory. | 2026-11-29T14:40:08Z |
-| 2 | [superpowers](https://github.com/obra/superpowers) | 329762 | 29371 | Shell | 211 | An agentic skills framework & software development methodology that works. | 2026-11-28T05:13:56Z |
-| 3 | [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 190899 | 27037 | Shell | 36 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | 2026-11-29T17:09:44Z |
-| 4 | [agency-agents](https://github.com/msitarzewski/agency-agents) | 171638 | 27941 | Shell | 40 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. | 2026-11-09T00:27:04Z |
-| 5 | [d3](https://github.com/d3/d3) | 114046 | 22654 | Shell | 5 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | 2026-11-23T23:23:19Z |
-| 6 | [papers-we-love](https://github.com/papers-we-love/papers-we-love) | 111965 | 6479 | Shell | 3 | Papers from the computer science community to read and discuss. | 2026-10-28T23:10:37Z |
-| 7 | [nvm](https://github.com/nvm-sh/nvm) | 96277 | 10704 | Shell | 313 | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. | 2026-11-29T05:18:56Z |
-| 8 | [Mole](https://github.com/tw93/Mole) | 76606 | 2766 | Shell | 8 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. | 2026-11-29T12:50:36Z |
-| 9 | [node](https://github.com/base/node) | 68247 | 3268 | Shell | 0 | Everything required to run your own Base node | 2026-09-08T20:01:17Z |
-| 10 | [leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62851 | 12257 | Shell | 215 | 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀  | 2026-10-24T02:51:43Z |
+| 1 | [skills](https://github.com/mattpocock/skills) | 336302 | 28332 | Shell | 224 | Skills for Real Engineers. Straight from my .agents directory. | 2026-11-30T13:48:55Z |
+| 2 | [superpowers](https://github.com/obra/superpowers) | 330642 | 29468 | Shell | 211 | An agentic skills framework & software development methodology that works. | 2026-11-28T05:13:56Z |
+| 3 | [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 190953 | 27041 | Shell | 36 | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | 2026-11-29T17:09:44Z |
+| 4 | [agency-agents](https://github.com/msitarzewski/agency-agents) | 172268 | 28046 | Shell | 41 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. | 2026-11-09T00:27:04Z |
+| 5 | [d3](https://github.com/d3/d3) | 114060 | 22655 | Shell | 5 | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | 2026-11-23T23:23:19Z |
+| 6 | [papers-we-love](https://github.com/papers-we-love/papers-we-love) | 111995 | 6475 | Shell | 3 | Papers from the computer science community to read and discuss. | 2026-10-28T23:10:37Z |
+| 7 | [nvm](https://github.com/nvm-sh/nvm) | 96300 | 10707 | Shell | 312 | Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. | 2026-11-30T20:02:11Z |
+| 8 | [Mole](https://github.com/tw93/Mole) | 76705 | 2769 | Shell | 0 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. | 2026-11-30T18:15:13Z |
+| 9 | [node](https://github.com/base/node) | 68244 | 3268 | Shell | 0 | Everything required to run your own Base node | 2026-09-08T20:01:17Z |
+| 10 | [leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62852 | 12258 | Shell | 215 | 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀  | 2026-10-24T02:51:43Z |
 
 
 ## Swift
@@ -625,16 +625,16 @@ This is top 10, for more click **[Top 100 Stars in Swift](Top100/Swift.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 119831 | 10773 | Swift | 225 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | 2026-11-29T17:13:30Z |
-| 2 | [swift](https://github.com/swiftlang/swift) | 70637 | 11085 | Swift | 7812 | The Swift Programming Language | 2026-11-29T17:16:09Z |
-| 3 | [awesome-ios](https://github.com/vsouza/awesome-ios) | 54151 | 7024 | Swift | 10 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects  | 2026-08-27T19:34:29Z |
-| 4 | [container](https://github.com/apple/container) | 52158 | 1848 | Swift | 402 | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.  | 2026-11-13T12:58:29Z |
-| 5 | [iina](https://github.com/iina/iina) | 47370 | 3016 | Swift | 1893 | The modern video player for macOS. | 2026-11-29T04:56:08Z |
-| 6 | [stats](https://github.com/exelban/stats) | 43742 | 1657 | Swift | 18 | macOS system monitor in your menu bar | 2026-11-29T10:42:53Z |
-| 7 | [Alamofire](https://github.com/Alamofire/Alamofire) | 42400 | 7636 | Swift | 31 | Elegant HTTP Networking in Swift | 2026-11-27T13:14:46Z |
-| 8 | [bitchat](https://github.com/permissionlesstech/bitchat) | 37223 | 5897 | Swift | 46 | bluetooth mesh chat, IRC vibes | 2026-11-29T09:32:24Z |
-| 9 | [UTM](https://github.com/utmapp/UTM) | 37126 | 1934 | Swift | 1001 | Virtual machines for iOS and macOS | 2026-11-18T09:02:56Z |
-| 10 | [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 36980 | 1957 | Swift | 1188 | Free and open-source macOS menu bar toolkit. | 2026-11-25T06:32:27Z |
+| 1 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 119918 | 10798 | Swift | 227 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | 2026-11-30T08:30:31Z |
+| 2 | [swift](https://github.com/swiftlang/swift) | 70639 | 11115 | Swift | 7819 | The Swift Programming Language | 2026-11-30T19:56:25Z |
+| 3 | [awesome-ios](https://github.com/vsouza/awesome-ios) | 54160 | 7023 | Swift | 10 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects  | 2026-08-27T19:34:29Z |
+| 4 | [container](https://github.com/apple/container) | 52175 | 1848 | Swift | 402 | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.  | 2026-11-13T12:58:29Z |
+| 5 | [iina](https://github.com/iina/iina) | 47382 | 3020 | Swift | 1892 | The modern video player for macOS. | 2026-11-30T19:55:47Z |
+| 6 | [stats](https://github.com/exelban/stats) | 43768 | 1658 | Swift | 21 | macOS system monitor in your menu bar | 2026-11-30T18:24:54Z |
+| 7 | [Alamofire](https://github.com/Alamofire/Alamofire) | 42400 | 7636 | Swift | 31 | Elegant HTTP Networking in Swift | 2026-11-30T19:09:57Z |
+| 8 | [bitchat](https://github.com/permissionlesstech/bitchat) | 37226 | 5896 | Swift | 44 | bluetooth mesh chat, IRC vibes | 2026-11-30T19:25:08Z |
+| 9 | [UTM](https://github.com/utmapp/UTM) | 37130 | 1934 | Swift | 1003 | Virtual machines for iOS and macOS | 2026-11-18T09:02:56Z |
+| 10 | [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 37102 | 1967 | Swift | 1209 | Free and open-source macOS menu bar toolkit. | 2026-11-25T06:32:27Z |
 
 
 ## TeX
@@ -643,16 +643,16 @@ This is top 10, for more click **[Top 100 Stars in TeX](Top100/TeX.md)**
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) | 38058 | 9159 | TeX | 65 | Deep Learning Book Chinese Translation | 2019-12-03T04:25:44Z |
-| 2 | [libpku](https://github.com/lib-pku/libpku) | 34193 | 8160 | TeX | 11 | 贵校课程资料民间整理 | 2022-01-05T04:09:27Z |
-| 3 | [Awesome-CV](https://github.com/posquit0/Awesome-CV) | 29047 | 5280 | TeX | 55 | :page_facing_up: Awesome CV is LaTeX template for your outstanding job application | 2026-10-30T15:15:18Z |
+| 1 | [deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) | 38112 | 9164 | TeX | 65 | Deep Learning Book Chinese Translation | 2019-12-03T04:25:44Z |
+| 2 | [libpku](https://github.com/lib-pku/libpku) | 34195 | 8160 | TeX | 11 | 贵校课程资料民间整理 | 2022-01-05T04:09:27Z |
+| 3 | [Awesome-CV](https://github.com/posquit0/Awesome-CV) | 29053 | 5279 | TeX | 55 | :page_facing_up: Awesome CV is LaTeX template for your outstanding job application | 2026-10-30T15:15:18Z |
 | 4 | [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) | 26207 | 4390 | TeX | 17 | The most cited deep learning papers | 2024-01-18T13:29:44Z |
-| 5 | [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25120 | 3057 | TeX | 70 | Latex code for making neural networks diagrams | 2023-08-21T17:47:04Z |
-| 6 | [whitepaper](https://github.com/unicitynetwork/whitepaper) | 20149 | 623 | TeX | 0 | None | 2026-11-20T11:12:43Z |
-| 7 | [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 14908 | 1028 | TeX | 11 | Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research. | 2026-10-11T02:56:34Z |
+| 5 | [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25121 | 3056 | TeX | 70 | Latex code for making neural networks diagrams | 2023-08-21T17:47:04Z |
+| 6 | [whitepaper](https://github.com/unicitynetwork/whitepaper) | 20147 | 623 | TeX | 0 | None | 2026-11-20T11:12:43Z |
+| 7 | [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 14936 | 1029 | TeX | 11 | Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research. | 2026-10-11T02:56:34Z |
 | 8 | [conv_arithmetic](https://github.com/vdumoulin/conv_arithmetic) | 14671 | 2308 | TeX | 6 | A technical report on convolution arithmetic in the context of deep learning | 2023-06-08T21:06:47Z |
 | 9 | [os01](https://github.com/tuhdo/os01) | 13789 | 796 | TeX | 63 | Bootstrap yourself to write an OS from scratch. A book for self-learner. | 2024-03-26T16:21:49Z |
-| 10 | [MathModel](https://github.com/zhanwen/MathModel) | 12528 | 2336 | TeX | 24 | 研究生数学建模，本科生数学建模、数学建模竞赛优秀论文，数学建模算法，LaTeX论文模板，算法思维导图，参考书籍，Matlab软件教程，PPT | 2025-09-20T03:38:22Z |
+| 10 | [MathModel](https://github.com/zhanwen/MathModel) | 12533 | 2337 | TeX | 24 | 研究生数学建模，本科生数学建模、数学建模竞赛优秀论文，数学建模算法，LaTeX论文模板，算法思维导图，参考书籍，Matlab软件教程，PPT | 2025-09-20T03:38:22Z |
 
 
 ## TypeScript
@@ -661,16 +661,16 @@ This is top 10, for more click **[Top 100 Stars in TypeScript](Top100/TypeScript
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [rea](https://github.com/morluto/rea) | 483192 | 117233 | TypeScript | 603 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-29T19:51:13Z |
-| 2 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459735 | 47351 | TypeScript | 84 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-27T12:00:14Z |
-| 3 | [openclaw](https://github.com/openclaw/openclaw) | 395436 | 83032 | TypeScript | 5489 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-29T20:03:52Z |
-| 4 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373030 | 45520 | TypeScript | 1 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-27T18:47:20Z |
-| 5 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288741 | 36100 | TypeScript | 0 | DeepSeek Harness: Everything is a Plugin. | 2026-11-28T12:36:09Z |
-| 6 | [opencode](https://github.com/anomalyco/opencode) | 229980 | 31353 | TypeScript | 2848 | The open source coding agent. | 2026-11-29T20:00:25Z |
-| 7 | [firecrawl](https://github.com/firecrawl/firecrawl) | 212849 | 11293 | TypeScript | 149 | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. | 2026-11-29T19:41:16Z |
-| 8 | [vue](https://github.com/vuejs/vue) | 212565 | 33653 | TypeScript | 368 | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core | 2024-10-10T07:24:15Z |
-| 9 | [n8n](https://github.com/n8n-io/n8n) | 212475 | 61701 | TypeScript | 310 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 2026-11-29T19:59:54Z |
-| 10 | [vscode](https://github.com/microsoft/vscode) | 195845 | 45710 | TypeScript | 18633 | Visual Studio Code | 2026-11-29T19:59:35Z |
+| 1 | [rea](https://github.com/morluto/rea) | 484624 | 117511 | TypeScript | 576 | Reverse engineer anything with agents, from app behavior down to native binaries. | 2026-11-30T19:20:18Z |
+| 2 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459771 | 47354 | TypeScript | 81 | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | 2026-11-30T15:28:16Z |
+| 3 | [openclaw](https://github.com/openclaw/openclaw) | 395481 | 83032 | TypeScript | 5473 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 2026-11-30T20:04:35Z |
+| 4 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373092 | 45525 | TypeScript | 3 | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | 2026-11-30T19:47:11Z |
+| 5 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 289211 | 36189 | TypeScript | 0 | DeepSeek Harness: Everything is a Plugin. | 2026-11-28T12:36:09Z |
+| 6 | [opencode](https://github.com/anomalyco/opencode) | 230221 | 31398 | TypeScript | 2891 | The open source coding agent. | 2026-11-30T19:55:53Z |
+| 7 | [firecrawl](https://github.com/firecrawl/firecrawl) | 213645 | 11358 | TypeScript | 154 | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. | 2026-11-30T15:34:44Z |
+| 8 | [n8n](https://github.com/n8n-io/n8n) | 212609 | 61711 | TypeScript | 313 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 2026-11-30T20:02:51Z |
+| 9 | [vue](https://github.com/vuejs/vue) | 212567 | 33650 | TypeScript | 368 | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core | 2024-10-10T07:24:15Z |
+| 10 | [vscode](https://github.com/microsoft/vscode) | 195905 | 44385 | TypeScript | 18648 | Visual Studio Code | 2026-11-30T20:03:59Z |
 
 
 ## Vim script
@@ -679,14 +679,14 @@ This is top 10, for more click **[Top 100 Stars in Vim script](Top100/Vim-script
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [neovim](https://github.com/neovim/neovim) | 104001 | 7339 | Vim Script | 1661 | Vim-fork focused on extensibility and usability | 2026-11-29T11:26:13Z |
-| 2 | [vim](https://github.com/vim/vim) | 41324 | 6241 | Vim Script | 1610 | The official Vim repository | 2026-11-29T18:30:47Z |
-| 3 | [vim-plug](https://github.com/junegunn/vim-plug) | 35793 | 1927 | Vim Script | 75 | :hibiscus: Minimalist Vim Plugin Manager | 2026-11-07T13:10:26Z |
-| 4 | [vimrc](https://github.com/amix/vimrc) | 31804 | 7191 | Vim Script | 13 | The ultimate Vim configuration (vimrc) | 2024-10-06T08:26:02Z |
-| 5 | [Vundle.vim](https://github.com/VundleVim/Vundle.vim) | 23905 | 2527 | Vim Script | 169 | Vundle, the plug-in manager for Vim | 2024-07-30T05:53:03Z |
-| 6 | [vim-fugitive](https://github.com/tpope/vim-fugitive) | 21831 | 1084 | Vim Script | 101 | fugitive.vim: A Git wrapper so awesome, it should be illegal | 2026-03-07T19:20:47Z |
-| 7 | [SpaceVim](https://github.com/wsdjeg/SpaceVim) | 20158 | 1396 | Vim Script | 5 | A modular configuration of Vim and Neovim | 2025-02-17T14:14:00Z |
+| 1 | [neovim](https://github.com/neovim/neovim) | 104044 | 7344 | Vim Script | 1661 | Vim-fork focused on extensibility and usability | 2026-11-30T17:00:31Z |
+| 2 | [vim](https://github.com/vim/vim) | 41349 | 6240 | Vim Script | 1618 | The official Vim repository | 2026-11-29T18:30:47Z |
+| 3 | [vim-plug](https://github.com/junegunn/vim-plug) | 35792 | 1928 | Vim Script | 75 | :hibiscus: Minimalist Vim Plugin Manager | 2026-11-07T13:10:26Z |
+| 4 | [vimrc](https://github.com/amix/vimrc) | 31803 | 7191 | Vim Script | 13 | The ultimate Vim configuration (vimrc) | 2024-10-06T08:26:02Z |
+| 5 | [Vundle.vim](https://github.com/VundleVim/Vundle.vim) | 23903 | 2527 | Vim Script | 169 | Vundle, the plug-in manager for Vim | 2024-07-30T05:53:03Z |
+| 6 | [vim-fugitive](https://github.com/tpope/vim-fugitive) | 21833 | 1084 | Vim Script | 101 | fugitive.vim: A Git wrapper so awesome, it should be illegal | 2026-03-07T19:20:47Z |
+| 7 | [SpaceVim](https://github.com/wsdjeg/SpaceVim) | 20157 | 1396 | Vim Script | 5 | A modular configuration of Vim and Neovim | 2025-02-17T14:14:00Z |
 | 8 | [nerdtree](https://github.com/preservim/nerdtree) | 20085 | 1433 | Vim Script | 30 | A tree explorer plugin for vim. | 2025-09-26T16:07:39Z |
-| 9 | [vim-galore](https://github.com/mhinz/vim-galore) | 18071 | 624 | Vim Script | 7 | :mortar_board: All things Vim! | 2023-12-22T22:15:38Z |
+| 9 | [vim-galore](https://github.com/mhinz/vim-galore) | 18072 | 624 | Vim Script | 7 | :mortar_board: All things Vim! | 2023-12-22T22:15:38Z |
 | 10 | [vim-airline](https://github.com/vim-airline/vim-airline) | 17961 | 1098 | Vim Script | 37 | lean & mean status/tabline for vim that's light as air | 2026-11-28T11:06:37Z |
 
